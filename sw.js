@@ -1,4 +1,4 @@
-var CACHE = 'nuannuan-draw-v2';
+var CACHE = 'nuannuan-draw-v3';
 
 var ASSETS = [
   './',
@@ -15,6 +15,14 @@ var ASSETS = [
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
   './assets/icons/apple-touch-icon.png',
+  './assets/outlines/nailong.svg',
+  './assets/outlines/kuromi.svg',
+  './assets/outlines/judy.svg',
+  './assets/outlines/pika.svg',
+  './assets/outlines/cinnamoroll.svg',
+  './assets/outlines/melody.svg',
+  './assets/outlines/cloudpup.svg',
+  './assets/outlines/starbear.svg',
   './assets/outlines/unicorn.svg',
   './assets/outlines/mermaid.svg',
   './assets/outlines/princess.svg',

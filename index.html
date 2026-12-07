@@ -23,23 +23,24 @@
 
     <main class="workspace">
       <aside class="panel materials">
-        <h2 id="theme-title">小昆虫</h2>
-        <p class="hint" id="theme-hint">翅膀和壳</p>
+        <h2 id="theme-title">卡通明星</h2>
+        <p class="hint" id="theme-hint">认识的动画角色</p>
         <div class="material-grid" id="material-grid"></div>
       </aside>
 
       <section class="stage">
         <div class="stage-head">
-          <span class="stage-name" id="current-title">独角兽</span>
-          <span class="stage-fact" id="current-fact">独角兽是传说里的动物，颜色随你设计。</span>
+          <span class="stage-name" id="current-title">奶龙</span>
+          <span class="stage-fact" id="current-fact">奶龙是动画片里的小恐龙。</span>
+          <span class="work-name" id="work-name">我的画</span>
         </div>
         <div class="canvas-wrap"><canvas id="board"></canvas></div>
         <div class="stage-actions">
           <button class="act" id="btn-undo" type="button">撤销</button>
           <button class="act" id="btn-redo" type="button">重做</button>
           <button class="act" id="btn-clear" type="button">清空</button>
-          <label class="title-field">画的名字 <input id="work-title" type="text" maxlength="24" value="我的画"></label>
-          <button class="act primary" id="btn-files" type="button">存到文件</button>
+          <button class="act primary" id="btn-save-work" type="button">保存作品</button>
+          <button class="act" id="btn-files" type="button">存到文件</button>
           <button class="act" id="btn-download" type="button">下载图片</button>
         </div>
       </section>
@@ -70,6 +71,17 @@
       <div class="modal-actions">
         <button class="act" data-close="confirm-clear" type="button">不擦</button>
         <button class="act danger" id="clear-yes" type="button">擦掉</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="confirm-switch" role="dialog" aria-label="确认换图案">
+    <div class="modal-card">
+      <h2>要换一张新图案吗？</h2>
+      <p>现在画的内容会被擦掉哦。想留着就先点「保存作品」。</p>
+      <div class="modal-actions">
+        <button class="act" data-close="confirm-switch" type="button">不换</button>
+        <button class="act danger" id="switch-yes" type="button">换图案</button>
       </div>
     </div>
   </div>

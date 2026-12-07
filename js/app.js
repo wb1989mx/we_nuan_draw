@@ -2,14 +2,15 @@
   'use strict';
 
   var state = {
-    theme: 'fantasy',
+    theme: 'cartoon',
     material: null,
     brush: 'crayon',
     color: '#D85A30',
     size: 0.035,
     board: null,
     saveTimer: null,
-    toastTimer: null
+    toastTimer: null,
+    pendingMaterial: null
   };
 
   function $(id) { return document.getElementById(id); }
@@ -59,14 +60,26 @@
       txt.appendChild(small);
       b.appendChild(img);
       b.appendChild(txt);
-      b.onclick = function () { selectMaterial(m.id); };
+      b.onclick = function () { requestMaterial(m.id); };
       box.appendChild(b);
     });
   }
 
-  function selectMaterial(id) {
+  function requestMaterial(id) {
+    if (state.material && state.material.id === id) { return; }
+    if (state.board && state.board.strokes.length) {
+      state.pendingMaterial = id;
+      show('confirm-switch');
+      return;
+    }
+    selectMaterial(id, true);
+  }
+
+  function selectMaterial(id, clearBoard) {
     var m = NS.Catalog.byId(id);
     if (!m) { return; }
+    if (clearBoard && state.board) { state.board.clear(); }
+    state.theme = m.theme;
     state.material = m;
     $('current-title').textContent = m.title;
     $('current-fact').textContent = m.fact;
@@ -74,6 +87,7 @@
     state.brush = m.brushes[0];
     state.color = m.palette[0];
     state.board.setTool(state.brush, state.color, state.size);
+    renderThemes();
     renderMaterials();
     renderBrushes();
     renderPalette();
@@ -124,12 +138,20 @@
     try { return state.board.canvas.toDataURL('image/jpeg', 0.55); } catch (e) { return ''; }
   }
 
+  function autoName() {
+    var d = new Date();
+    function two(n) { return n < 10 ? '0' + n : String(n); }
+    var stamp = two(d.getMonth() + 1) + two(d.getDate()) + '-' + two(d.getHours()) + two(d.getMinutes());
+    var title = state.material ? state.material.title : '我的画';
+    return title + ' ' + stamp;
+  }
+
   function saveAutosave() {
     if (!state.material) { return; }
     NS.Storage.save({
       id: 'autosave',
       materialId: state.material.id,
-      title: ($('work-title').value || '我的画') + '（自动保存）',
+      title: autoName(),
       strokes: state.board.strokes,
       thumb: thumbnail(),
       createdAt: Date.now()
@@ -141,26 +163,43 @@
     state.saveTimer = setTimeout(saveAutosave, 1800);
   }
 
+  function saveWork() {
+    if (!state.material) { toast('先选一张图案吧'); return; }
+    if (!state.board.strokes.length) { toast('画几笔再保存吧'); return; }
+    var record = {
+      id: 'work-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+      materialId: state.material.id,
+      title: autoName(),
+      strokes: state.board.strokes,
+      thumb: thumbnail(),
+      createdAt: Date.now()
+    };
+    NS.Storage.save(record).then(function () {
+      toast('已存好：' + record.title);
+    }).catch(function () { toast('保存没成功，请再试一次'); });
+  }
+
   function restore(record) {
-    if (record.materialId) { selectMaterial(record.materialId); }
-    $('work-title').value = record.title ? record.title.replace('（自动保存）', '') : '我的画';
+    if (record.materialId) { selectMaterial(record.materialId, false); }
+    $('work-name').textContent = record.title || '我的画';
     state.board.loadStrokes(record.strokes);
     toast('画作已打开');
   }
 
   function openAlbum() {
     NS.Storage.getAll().then(function (rows) {
+      var works = rows.filter(function (r) { return r.id !== 'autosave'; });
       var grid = $('album-grid');
       grid.innerHTML = '';
-      if (!rows.length) {
+      if (!works.length) {
         var p = document.createElement('p');
         p.className = 'hint';
-        p.textContent = '作品本还是空的，画一幅吧。';
+        p.textContent = '作品本还是空的。画好以后点「保存作品」就会收进来。';
         grid.appendChild(p);
         show('album');
         return;
       }
-      rows.forEach(function (r) {
+      works.forEach(function (r) {
         var item = document.createElement('div');
         item.className = 'album-item';
         var img = document.createElement('img');
@@ -195,15 +234,23 @@
     state.board = new NS.DrawingBoard($('board'), { onChange: queueAutosave });
 
     renderThemes();
-    selectMaterial('unicorn');
+    selectMaterial('nailong', false);
 
     $('btn-undo').onclick = function () { if (!state.board.undo()) { toast('没有可以撤销的啦'); } };
     $('btn-redo').onclick = function () { if (!state.board.redo()) { toast('没有可以重做的啦'); } };
     $('btn-clear').onclick = function () { show('confirm-clear'); };
     $('clear-yes').onclick = function () { state.board.clear(); hide('confirm-clear'); toast('画板擦干净啦'); };
+    $('btn-save-work').onclick = saveWork;
     $('btn-files').onclick = function () { NS.Exporter.saveToFiles(state.board, toast); };
     $('btn-download').onclick = function () { NS.Exporter.downloadPng(state.board, toast); };
     $('btn-album').onclick = openAlbum;
+
+    $('switch-yes').onclick = function () {
+      var id = state.pendingMaterial;
+      state.pendingMaterial = null;
+      hide('confirm-switch');
+      if (id) { selectMaterial(id, true); }
+    };
 
     $('brush-size').oninput = function () {
       state.size = parseInt(this.value, 10) / 100;
@@ -212,15 +259,22 @@
 
     Array.prototype.forEach.call(document.querySelectorAll('[data-close]'), function (b) {
       b.onclick = function () {
-        hide(b.getAttribute('data-close'));
-        if (b.getAttribute('data-close') === 'install-guide') { NS.Install.markDone(); }
+        var which = b.getAttribute('data-close');
+        hide(which);
+        if (which === 'confirm-switch') { state.pendingMaterial = null; }
+        if (which === 'install-guide') { NS.Install.markDone(); }
       };
     });
 
     setTimeout(function () { state.board.resize(); }, 120);
 
     if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
-      window.__DW = { state: state, board: function () { return state.board; } };
+      window.__DW = {
+        state: state,
+        board: function () { return state.board; },
+        saveWork: saveWork,
+        openAlbum: openAlbum
+      };
     }
 
     if ('serviceWorker' in navigator && location.protocol !== 'file:') {

@@ -7,7 +7,7 @@
   "required": ["id", "theme", "title", "outline", "palette", "brushes", "fact", "difficulty"],
   "properties": {
     "id": { "type": "string", "description": "稳定唯一标识，发布后不得更改" },
-    "theme": { "type": "string", "enum": ["insect", "animal", "plant", "fantasy", "sweet"] },
+    "theme": { "type": "string", "enum": ["insect", "animal", "plant", "fantasy", "sweet", "cartoon"] },
     "title": { "type": "string", "description": "中文显示名" },
     "outline": { "type": "string", "description": "SVG 轮廓相对路径" },
     "palette": { "type": "array", "items": { "type": "string" }, "minItems": 4, "description": "推荐色盘，十六进制颜色" },

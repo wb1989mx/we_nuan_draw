@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<g fill="none" stroke="#4A3B32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150 108 L118 44 L162 82 M250 108 L282 44 L238 82"/>
+<path d="M118 44 L152 78 M282 44 L248 78"/>
+<path d="M152 120 C140 76 174 58 200 58 C226 58 260 76 248 120 C258 160 236 194 200 194 C164 194 142 160 152 120 Z"/>
+<circle cx="178" cy="122" r="9"/><circle cx="222" cy="122" r="9"/>
+<circle cx="176" cy="119" r="3" fill="#FFFFFF" stroke="none"/>
+<circle cx="220" cy="119" r="3" fill="#FFFFFF" stroke="none"/>
+<circle cx="160" cy="150" r="9" fill="#E24B4A" stroke="none"/>
+<circle cx="240" cy="150" r="9" fill="#E24B4A" stroke="none"/>
+<path d="M190 152 L200 160 L210 152"/>
+<path d="M192 166 Q200 176 208 166"/>
+<path d="M252 190 C288 182 310 154 296 130 C288 116 270 120 272 136 C284 132 290 146 280 156 C270 166 256 168 244 164"/>
+<path d="M164 194 L156 232 M236 194 L244 232"/>
+<path d="M144 232 q12 10 24 0 M232 232 q12 10 24 0"/>
+</g>
+<g fill="#FBE7A1" stroke="none" opacity="0.6"><path d="M152 120 C140 76 174 58 200 58 C226 58 260 76 248 120 C258 160 236 194 200 194 C164 194 142 160 152 120 Z"/></g>
+<g fill="#2C2C2A" stroke="none"><path d="M118 44 L140 70 L128 74 Z"/><path d="M282 44 L260 70 L272 74 Z"/></g>
+</svg>
