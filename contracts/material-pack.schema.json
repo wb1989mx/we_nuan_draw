@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://we-nuan-draw.local/contracts/material-pack.schema.json",
+  "title": "MaterialPack",
+  "description": "素材包契约：新增主题或素材只新增记录，不修改已有字段（字段只增不删改）。",
+  "type": "object",
+  "required": ["id", "theme", "title", "outline", "palette", "brushes", "fact", "difficulty"],
+  "properties": {
+    "id": { "type": "string", "description": "稳定唯一标识，发布后不得更改" },
+    "theme": { "type": "string", "enum": ["insect", "animal", "plant"] },
+    "title": { "type": "string", "description": "中文显示名" },
+    "outline": { "type": "string", "description": "SVG 轮廓相对路径" },
+    "palette": { "type": "array", "items": { "type": "string" }, "minItems": 4, "description": "推荐色盘，十六进制颜色" },
+    "brushes": { "type": "array", "items": { "type": "string", "enum": ["crayon", "marker", "watercolor", "glitter"] }, "minItems": 1 },
+    "fact": { "type": "string", "maxLength": 40, "description": "一句自然小知识" },
+    "difficulty": { "type": "integer", "minimum": 1, "maximum": 3, "description": "1 带色提示 2 线稿 3 空白" }
+  },
+  "additionalProperties": true
+}

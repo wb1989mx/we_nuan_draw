@@ -1,0 +1,16 @@
+{
+  "name": "暖暖画室 · 自然小画家",
+  "short_name": "暖暖画室",
+  "description": "给 6-10 岁孩子的自然主题绘画板，断网也能画。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#FFF7EC",
+  "theme_color": "#FFB067",
+  "icons": [
+    { "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

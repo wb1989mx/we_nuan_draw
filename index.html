@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>暖暖画室 · 自然小画家</title>
+  <meta name="theme-color" content="#FFB067">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="暖暖画室">
+  <link rel="icon" type="image/png" href="./assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">暖暖画室</div>
+      <nav class="themes" id="theme-tabs" aria-label="主题选择"></nav>
+      <button class="top-btn" id="btn-album" type="button">作品本</button>
+    </header>
+
+    <main class="workspace">
+      <aside class="panel materials">
+        <h2 id="theme-title">小昆虫</h2>
+        <p class="hint" id="theme-hint">翅膀和壳</p>
+        <div class="material-grid" id="material-grid"></div>
+      </aside>
+
+      <section class="stage">
+        <div class="stage-head">
+          <span class="stage-name" id="current-title">花蝴蝶</span>
+          <span class="stage-fact" id="current-fact">蝴蝶用触角闻味道。</span>
+        </div>
+        <div class="canvas-wrap"><canvas id="board"></canvas></div>
+        <div class="stage-actions">
+          <button class="act" id="btn-undo" type="button">撤销</button>
+          <button class="act" id="btn-redo" type="button">重做</button>
+          <button class="act" id="btn-clear" type="button">清空</button>
+          <label class="title-field">画的名字 <input id="work-title" type="text" maxlength="24" value="我的画"></label>
+          <button class="act primary" id="btn-files" type="button">存到文件</button>
+          <button class="act" id="btn-download" type="button">下载图片</button>
+        </div>
+      </section>
+
+      <aside class="panel tools">
+        <h2>选画笔</h2>
+        <div class="brush-list" id="brush-list"></div>
+        <h2>选颜色</h2>
+        <div class="palette" id="palette"></div>
+        <h2>粗细</h2>
+        <input id="brush-size" class="size" type="range" min="1" max="8" step="1" value="3">
+        <p class="hint">画笔和颜色会跟着小动物一起变哦</p>
+      </aside>
+    </main>
+  </div>
+
+  <div class="modal hidden" id="album" role="dialog" aria-label="作品本">
+    <div class="modal-card wide">
+      <div class="modal-head"><h2>我的作品本</h2><button class="close" data-close="album" type="button">关闭</button></div>
+      <div class="album-grid" id="album-grid"></div>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="confirm-clear" role="dialog" aria-label="确认清空">
+    <div class="modal-card">
+      <h2>要把画擦掉吗？</h2>
+      <p>擦掉以后就找不回来啦。</p>
+      <div class="modal-actions">
+        <button class="act" data-close="confirm-clear" type="button">不擦</button>
+        <button class="act danger" id="clear-yes" type="button">擦掉</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="install-guide" role="dialog" aria-label="安装到主屏幕">
+    <div class="modal-card">
+      <h2>把画室放到桌面上</h2>
+      <p class="step"><b>1</b> 点屏幕下方的「分享」按钮（方框带向上箭头）</p>
+      <p class="step"><b>2</b> 在菜单里找到「添加到主屏幕」</p>
+      <p class="step"><b>3</b> 点右上角的「添加」</p>
+      <p class="hint">以后从桌面图标打开，全屏、不用网也能画。</p>
+      <div class="modal-actions"><button class="act primary" data-close="install-guide" type="button">知道了</button></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <script src="./js/content/catalog.js"></script>
+  <script src="./js/core/brushes.js"></script>
+  <script src="./js/core/board.js"></script>
+  <script src="./js/platform/storage.js"></script>
+  <script src="./js/platform/exporter.js"></script>
+  <script src="./js/platform/install.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
