@@ -25,4 +25,5 @@
 - `js/platform/`：存储、导出、PWA 安装引导
 - `contracts/material-pack.schema.json`：素材包契约，字段只增不删改
 
+
 新增主题或素材只需增加 SVG 与配置记录，不改动画板核心。

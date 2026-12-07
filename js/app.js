@@ -2,7 +2,7 @@
   'use strict';
 
   var state = {
-    theme: 'insect',
+    theme: 'fantasy',
     material: null,
     brush: 'crayon',
     color: '#D85A30',
@@ -195,7 +195,7 @@
     state.board = new NS.DrawingBoard($('board'), { onChange: queueAutosave });
 
     renderThemes();
-    selectMaterial('butterfly');
+    selectMaterial('unicorn');
 
     $('btn-undo').onclick = function () { if (!state.board.undo()) { toast('没有可以撤销的啦'); } };
     $('btn-redo').onclick = function () { if (!state.board.redo()) { toast('没有可以重做的啦'); } };

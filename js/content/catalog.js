@@ -2,8 +2,10 @@
   'use strict';
 
   var THEMES = [
-    { id: 'insect', title: '小昆虫', hint: '翅膀和壳', color: '#639922' },
+    { id: 'fantasy', title: '梦幻王国', hint: '独角兽和魔法', color: '#A6539E' },
     { id: 'animal', title: '小动物', hint: '毛茸茸的朋友', color: '#D85A30' },
+    { id: 'sweet', title: '甜品屋', hint: '甜甜的下午茶', color: '#D4537E' },
+    { id: 'insect', title: '小昆虫', hint: '翅膀和壳', color: '#639922' },
     { id: 'plant', title: '小植物', hint: '会开花会长大', color: '#BA7517' }
   ];
 
@@ -15,6 +17,174 @@
   ];
 
   var MATERIALS = [
+    {
+      id: 'unicorn', theme: 'fantasy', title: '独角兽',
+      outline: './assets/outlines/unicorn.svg',
+      palette: ['#F4C0D1', '#B79ACF', '#FBE7A1', '#85B7EB'],
+      brushes: ['glitter', 'crayon', 'watercolor'],
+      fact: '独角兽是传说里的动物，颜色随你设计。', difficulty: 1
+    },
+    {
+      id: 'mermaid', theme: 'fantasy', title: '美人鱼',
+      outline: './assets/outlines/mermaid.svg',
+      palette: ['#85B7EB', '#A8D8C8', '#F4C0D1', '#FBE7A1'],
+      brushes: ['watercolor', 'glitter'],
+      fact: '美人鱼住在童话里，海里没有哦。', difficulty: 1
+    },
+    {
+      id: 'princess', theme: 'fantasy', title: '小公主',
+      outline: './assets/outlines/princess.svg',
+      palette: ['#F4C0D1', '#D4537E', '#FBE7A1', '#B79ACF'],
+      brushes: ['crayon', 'glitter'],
+      fact: '公主的故事有很多版本，你可以画自己的。', difficulty: 1
+    },
+    {
+      id: 'castle', theme: 'fantasy', title: '糖果城堡',
+      outline: './assets/outlines/castle.svg',
+      palette: ['#F4C0D1', '#FBE7A1', '#85B7EB', '#D4537E'],
+      brushes: ['marker', 'glitter'],
+      fact: '真的城堡有厚厚的墙，用来保护里面的人。', difficulty: 2
+    },
+    {
+      id: 'fairy', theme: 'fantasy', title: '小仙子',
+      outline: './assets/outlines/fairy.svg',
+      palette: ['#A8D8C8', '#F4C0D1', '#FBE7A1', '#B79ACF'],
+      brushes: ['glitter', 'watercolor'],
+      fact: '小仙子住在故事里，你可以给它画翅膀。', difficulty: 1
+    },
+    {
+      id: 'rainbow', theme: 'fantasy', title: '彩虹和云',
+      outline: './assets/outlines/rainbow.svg',
+      palette: ['#E24B4A', '#EF9F27', '#639922', '#85B7EB'],
+      brushes: ['watercolor', 'marker'],
+      fact: '彩虹是阳光穿过小水滴变出来的。', difficulty: 1
+    },
+    {
+      id: 'crown', theme: 'fantasy', title: '宝石皇冠',
+      outline: './assets/outlines/crown.svg',
+      palette: ['#FBE7A1', '#D4537E', '#85B7EB', '#B79ACF'],
+      brushes: ['glitter', 'marker'],
+      fact: '宝石有很多切面，会把光反射到各处。', difficulty: 2
+    },
+    {
+      id: 'star', theme: 'fantasy', title: '微笑小星星',
+      outline: './assets/outlines/star.svg',
+      palette: ['#FBE7A1', '#EF9F27', '#85B7EB', '#F4C0D1'],
+      brushes: ['glitter', 'crayon'],
+      fact: '星星自己是会发光的大火球。', difficulty: 1
+    },
+
+    {
+      id: 'cat', theme: 'animal', title: '小花猫',
+      outline: './assets/outlines/cat.svg',
+      palette: ['#F0997B', '#EF9F27', '#D4537E', '#5F5E5A'],
+      brushes: ['crayon', 'watercolor'], fact: '猫的胡须能量缝隙。', difficulty: 1
+    },
+    {
+      id: 'rabbit', theme: 'animal', title: '小白兔',
+      outline: './assets/outlines/rabbit.svg',
+      palette: ['#F4C0D1', '#FAC775', '#D4537E', '#85B7EB'],
+      brushes: ['crayon', 'watercolor'], fact: '兔子的耳朵会散热。', difficulty: 1
+    },
+    {
+      id: 'panda', theme: 'animal', title: '大熊猫',
+      outline: './assets/outlines/panda.svg',
+      palette: ['#2C2C2A', '#F1EFE8', '#639922', '#D85A30'],
+      brushes: ['crayon', 'marker'], fact: '熊猫每天要吃很多竹子。', difficulty: 2
+    },
+    {
+      id: 'deer', theme: 'animal', title: '梅花鹿',
+      outline: './assets/outlines/deer.svg',
+      palette: ['#D85A30', '#FBE7A1', '#F1EFE8', '#639922'],
+      brushes: ['crayon', 'watercolor'],
+      fact: '小鹿身上的白点长大后会慢慢变淡。', difficulty: 1
+    },
+    {
+      id: 'owl', theme: 'animal', title: '猫头鹰',
+      outline: './assets/outlines/owl.svg',
+      palette: ['#BA7517', '#FBE7A1', '#F0997B', '#85B7EB'],
+      brushes: ['crayon', 'marker'],
+      fact: '猫头鹰的脖子能转过大半圈。', difficulty: 2
+    },
+    {
+      id: 'fox', theme: 'animal', title: '小狐狸',
+      outline: './assets/outlines/fox.svg',
+      palette: ['#EF9F27', '#D85A30', '#F1EFE8', '#F4C0D1'],
+      brushes: ['crayon', 'watercolor'],
+      fact: '狐狸的尾巴到冬天会更蓬松。', difficulty: 1
+    },
+    {
+      id: 'puppy', theme: 'animal', title: '小狗',
+      outline: './assets/outlines/puppy.svg',
+      palette: ['#FAC775', '#F0997B', '#F4C0D1', '#85B7EB'],
+      brushes: ['crayon', 'marker'],
+      fact: '小狗鼻子湿湿的，更容易闻到气味。', difficulty: 1
+    },
+    {
+      id: 'flamingo', theme: 'animal', title: '火烈鸟',
+      outline: './assets/outlines/flamingo.svg',
+      palette: ['#F4C0D1', '#D4537E', '#EF9F27', '#85B7EB'],
+      brushes: ['watercolor', 'glitter'],
+      fact: '火烈鸟吃的小虾和藻让它变粉红。', difficulty: 1
+    },
+
+    {
+      id: 'icecream', theme: 'sweet', title: '冰淇淋',
+      outline: './assets/outlines/icecream.svg',
+      palette: ['#F4C0D1', '#FBE7A1', '#85B7EB', '#E24B4A'],
+      brushes: ['crayon', 'glitter'],
+      fact: '冰淇淋遇到热气会融化，要快点吃。', difficulty: 1
+    },
+    {
+      id: 'cupcake', theme: 'sweet', title: '纸杯蛋糕',
+      outline: './assets/outlines/cupcake.svg',
+      palette: ['#F4C0D1', '#FBE7A1', '#D4537E', '#B79ACF'],
+      brushes: ['crayon', 'marker'],
+      fact: '蛋糕里的小孔是气泡撑出来的。', difficulty: 1
+    },
+    {
+      id: 'donut', theme: 'sweet', title: '甜甜圈',
+      outline: './assets/outlines/donut.svg',
+      palette: ['#F4C0D1', '#FBE7A1', '#D4537E', '#85B7EB'],
+      brushes: ['crayon', 'glitter'],
+      fact: '甜甜圈中间的小洞是炸出来的。', difficulty: 1
+    },
+    {
+      id: 'strawberry', theme: 'sweet', title: '草莓',
+      outline: './assets/outlines/strawberry.svg',
+      palette: ['#E24B4A', '#639922', '#FBE7A1', '#F4C0D1'],
+      brushes: ['marker', 'watercolor'],
+      fact: '草莓表面那些小点是它真正的果实。', difficulty: 2
+    },
+    {
+      id: 'macaron', theme: 'sweet', title: '马卡龙',
+      outline: './assets/outlines/macaron.svg',
+      palette: ['#F4C0D1', '#A8D8C8', '#FBE7A1', '#B79ACF'],
+      brushes: ['watercolor', 'crayon'],
+      fact: '马卡龙两片脆壳中间夹着奶油。', difficulty: 1
+    },
+    {
+      id: 'lollipop', theme: 'sweet', title: '棒棒糖',
+      outline: './assets/outlines/lollipop.svg',
+      palette: ['#F4C0D1', '#85B7EB', '#FBE7A1', '#D4537E'],
+      brushes: ['glitter', 'marker'],
+      fact: '棒棒糖是硬硬的糖加上一根小棍。', difficulty: 1
+    },
+    {
+      id: 'birthdaycake', theme: 'sweet', title: '生日蛋糕',
+      outline: './assets/outlines/birthdaycake.svg',
+      palette: ['#F4C0D1', '#FBE7A1', '#E24B4A', '#85B7EB'],
+      brushes: ['crayon', 'glitter'],
+      fact: '吹蜡烛以前，要先在心里许个愿。', difficulty: 2
+    },
+    {
+      id: 'cookie', theme: 'sweet', title: '小饼干',
+      outline: './assets/outlines/cookie.svg',
+      palette: ['#FAC775', '#BA7517', '#F4C0D1', '#5F5E5A'],
+      brushes: ['crayon', 'marker'],
+      fact: '饼干烤以前是软软的面团。', difficulty: 2
+    },
+
     {
       id: 'butterfly', theme: 'insect', title: '花蝴蝶',
       outline: './assets/outlines/butterfly.svg',
@@ -35,23 +205,41 @@
       brushes: ['marker', 'glitter'], fact: '蜜蜂跳舞告诉同伴花在哪。', difficulty: 2
     },
     {
-      id: 'cat', theme: 'animal', title: '小花猫',
-      outline: './assets/outlines/cat.svg',
-      palette: ['#F0997B', '#EF9F27', '#D4537E', '#5F5E5A'],
-      brushes: ['crayon', 'watercolor'], fact: '猫的胡须能量缝隙。', difficulty: 1
+      id: 'dragonfly', theme: 'insect', title: '红蜻蜓',
+      outline: './assets/outlines/dragonfly.svg',
+      palette: ['#E24B4A', '#85B7EB', '#FBE7A1', '#639922'],
+      brushes: ['watercolor', 'glitter'],
+      fact: '蜻蜓能停在空中，还能往后飞。', difficulty: 1
     },
     {
-      id: 'rabbit', theme: 'animal', title: '小白兔',
-      outline: './assets/outlines/rabbit.svg',
-      palette: ['#F4C0D1', '#FAC775', '#D4537E', '#85B7EB'],
-      brushes: ['crayon', 'watercolor'], fact: '兔子的耳朵会散热。', difficulty: 1
+      id: 'firefly', theme: 'insect', title: '萤火虫',
+      outline: './assets/outlines/firefly.svg',
+      palette: ['#FBE7A1', '#639922', '#2C2C2A', '#85B7EB'],
+      brushes: ['glitter', 'watercolor'],
+      fact: '萤火虫靠肚子上的光找朋友。', difficulty: 1
     },
     {
-      id: 'panda', theme: 'animal', title: '大熊猫',
-      outline: './assets/outlines/panda.svg',
-      palette: ['#2C2C2A', '#F1EFE8', '#639922', '#D85A30'],
-      brushes: ['crayon', 'marker'], fact: '熊猫每天要吃很多竹子。', difficulty: 2
+      id: 'ant', theme: 'insect', title: '小蚂蚁',
+      outline: './assets/outlines/ant.svg',
+      palette: ['#5F5E5A', '#D85A30', '#639922', '#FBE7A1'],
+      brushes: ['crayon', 'marker'],
+      fact: '蚂蚁靠气味找路，还会碰触角说话。', difficulty: 2
     },
+    {
+      id: 'caterpillar', theme: 'insect', title: '毛毛虫',
+      outline: './assets/outlines/caterpillar.svg',
+      palette: ['#639922', '#EF9F27', '#F4C0D1', '#BA7517'],
+      brushes: ['crayon', 'watercolor'],
+      fact: '毛毛虫长大以后会变成蝴蝶。', difficulty: 1
+    },
+    {
+      id: 'mantis', theme: 'insect', title: '小螳螂',
+      outline: './assets/outlines/mantis.svg',
+      palette: ['#639922', '#3B6D11', '#FBE7A1', '#85B7EB'],
+      brushes: ['marker', 'crayon'],
+      fact: '螳螂的两只前脚像小镰刀。', difficulty: 2
+    },
+
     {
       id: 'sunflower', theme: 'plant', title: '向日葵',
       outline: './assets/outlines/sunflower.svg',
@@ -69,6 +257,41 @@
       outline: './assets/outlines/mushroom.svg',
       palette: ['#E24B4A', '#F1EFE8', '#BA7517', '#639922'],
       brushes: ['crayon', 'glitter'], fact: '蘑菇不是植物，是真菌。', difficulty: 1
+    },
+    {
+      id: 'rose', theme: 'plant', title: '玫瑰花',
+      outline: './assets/outlines/rose.svg',
+      palette: ['#D4537E', '#F4C0D1', '#639922', '#FBE7A1'],
+      brushes: ['watercolor', 'crayon'],
+      fact: '玫瑰枝上的小刺能保护自己。', difficulty: 1
+    },
+    {
+      id: 'sakura', theme: 'plant', title: '樱花',
+      outline: './assets/outlines/sakura.svg',
+      palette: ['#F4C0D1', '#D4537E', '#FBE7A1', '#85B7EB'],
+      brushes: ['watercolor', 'glitter'],
+      fact: '樱花大多是先开花，再长叶子。', difficulty: 1
+    },
+    {
+      id: 'tulip', theme: 'plant', title: '郁金香',
+      outline: './assets/outlines/tulip.svg',
+      palette: ['#D4537E', '#E24B4A', '#639922', '#FBE7A1'],
+      brushes: ['crayon', 'watercolor'],
+      fact: '郁金香白天张开，晚上会合上。', difficulty: 1
+    },
+    {
+      id: 'lavender', theme: 'plant', title: '薰衣草',
+      outline: './assets/outlines/lavender.svg',
+      palette: ['#B79ACF', '#9B72CF', '#639922', '#FBE7A1'],
+      brushes: ['watercolor', 'glitter'],
+      fact: '薰衣草的花有淡淡的香味。', difficulty: 2
+    },
+    {
+      id: 'clover', theme: 'plant', title: '四叶草',
+      outline: './assets/outlines/clover.svg',
+      palette: ['#639922', '#3B6D11', '#FBE7A1', '#85B7EB'],
+      brushes: ['crayon', 'marker'],
+      fact: '四叶草很少见，常被当作幸运草。', difficulty: 1
     }
   ];
 

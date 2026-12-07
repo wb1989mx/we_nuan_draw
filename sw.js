@@ -1,4 +1,4 @@
-var CACHE = 'nuannuan-draw-v1';
+var CACHE = 'nuannuan-draw-v2';
 
 var ASSETS = [
   './',
@@ -15,15 +15,46 @@ var ASSETS = [
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
   './assets/icons/apple-touch-icon.png',
-  './assets/outlines/butterfly.svg',
-  './assets/outlines/ladybug.svg',
-  './assets/outlines/bee.svg',
+  './assets/outlines/unicorn.svg',
+  './assets/outlines/mermaid.svg',
+  './assets/outlines/princess.svg',
+  './assets/outlines/castle.svg',
+  './assets/outlines/fairy.svg',
+  './assets/outlines/rainbow.svg',
+  './assets/outlines/crown.svg',
+  './assets/outlines/star.svg',
   './assets/outlines/cat.svg',
   './assets/outlines/rabbit.svg',
   './assets/outlines/panda.svg',
+  './assets/outlines/deer.svg',
+  './assets/outlines/owl.svg',
+  './assets/outlines/fox.svg',
+  './assets/outlines/puppy.svg',
+  './assets/outlines/flamingo.svg',
+  './assets/outlines/icecream.svg',
+  './assets/outlines/cupcake.svg',
+  './assets/outlines/donut.svg',
+  './assets/outlines/strawberry.svg',
+  './assets/outlines/macaron.svg',
+  './assets/outlines/lollipop.svg',
+  './assets/outlines/birthdaycake.svg',
+  './assets/outlines/cookie.svg',
+  './assets/outlines/butterfly.svg',
+  './assets/outlines/ladybug.svg',
+  './assets/outlines/bee.svg',
+  './assets/outlines/dragonfly.svg',
+  './assets/outlines/firefly.svg',
+  './assets/outlines/ant.svg',
+  './assets/outlines/caterpillar.svg',
+  './assets/outlines/mantis.svg',
   './assets/outlines/sunflower.svg',
   './assets/outlines/cactus.svg',
-  './assets/outlines/mushroom.svg'
+  './assets/outlines/mushroom.svg',
+  './assets/outlines/rose.svg',
+  './assets/outlines/sakura.svg',
+  './assets/outlines/tulip.svg',
+  './assets/outlines/lavender.svg',
+  './assets/outlines/clover.svg'
 ];
 
 self.addEventListener('install', function (e) {

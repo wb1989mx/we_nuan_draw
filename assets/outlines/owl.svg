@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<g fill="none" stroke="#5A4638" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M156 82 L146 54 L180 70 M244 82 L254 54 L220 70"/>
+<path d="M200 70 C146 70 118 116 118 166 C118 224 154 254 200 254 C246 254 282 224 282 166 C282 116 254 70 200 70 Z"/>
+<circle cx="166" cy="146" r="34"/><circle cx="234" cy="146" r="34"/>
+<circle cx="166" cy="146" r="16"/><circle cx="234" cy="146" r="16"/>
+<circle cx="162" cy="142" r="5" fill="#5A4638" stroke="none"/>
+<circle cx="230" cy="142" r="5" fill="#5A4638" stroke="none"/>
+<circle cx="170" cy="152" r="3" fill="#FFFFFF" stroke="none"/>
+<circle cx="238" cy="152" r="3" fill="#FFFFFF" stroke="none"/>
+<path d="M188 168 L200 188 L212 168 Z"/>
+<path d="M150 196 q16 14 30 0 q14 14 20 0 q14 14 20 0 q14 14 30 0"/>
+<path d="M132 184 C112 196 112 226 140 238 M268 184 C288 196 288 226 260 238"/>
+<path d="M176 248 L170 266 M186 248 L184 268 M214 248 L216 268 M224 248 L230 266"/>
+<path d="M96 272 C150 262 250 262 304 272"/>
+<path d="M282 266 q14 -12 24 -8 q-6 12 -20 12"/>
+</g>
+<g fill="#F6C9D8" stroke="none"><ellipse cx="132" cy="174" rx="8" ry="5"/><ellipse cx="268" cy="174" rx="8" ry="5"/></g>
+</svg>

@@ -44,7 +44,17 @@ body { overflow: hidden; }
   color: #B85C1E;
 }
 
-.themes { display: flex; gap: 10px; flex: 1; flex-wrap: wrap; }
+.themes {
+  display: flex;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.themes::-webkit-scrollbar { display: none; }
 
 .theme-tab {
   min-height: 52px;

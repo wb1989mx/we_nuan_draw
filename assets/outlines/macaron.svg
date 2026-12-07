@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<g fill="none" stroke="#5A4638" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M96 158 C96 108 142 78 200 78 C258 78 304 108 304 158 Z"/>
+<path d="M96 178 C96 228 142 258 200 258 C258 258 304 228 304 178 Z"/>
+<path d="M96 158 L96 178 Q200 196 304 178 L304 158 Q200 176 96 158 Z"/>
+<path d="M104 166 Q200 186 296 166 M104 170 Q200 190 296 170"/>
+<circle cx="136" cy="132" r="5"/><circle cx="178" cy="110" r="5"/><circle cx="226" cy="118" r="5"/><circle cx="266" cy="142" r="5"/>
+<circle cx="154" cy="210" r="4"/><circle cx="202" cy="222" r="4"/><circle cx="250" cy="210" r="4"/>
+<path d="M120 268 q14 8 28 0 M252 268 q14 8 28 0"/>
+<path d="M74 92 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z"/>
+<path d="M330 240 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z"/>
+</g>
+<g fill="#F6C9D8" stroke="none" opacity="0.5"><path d="M96 158 C96 108 142 78 200 78 C258 78 304 108 304 158 Z"/><path d="M96 178 C96 228 142 258 200 258 C258 258 304 228 304 178 Z"/></g>
+<g fill="#FBE7A1" stroke="none" opacity="0.8"><path d="M96 158 L96 178 Q200 196 304 178 L304 158 Q200 176 96 158 Z"/></g>
+</svg>
