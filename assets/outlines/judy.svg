@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<title>兔子警官</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M160 108 C150 60 148 24 162 18 C176 24 180 66 178 106"/>
+<path d="M222 106 C220 66 224 24 238 18 C252 24 250 60 240 108"/>
+<path d="M160 104 C158 152 172 186 200 186 C228 186 242 152 240 104 C224 128 176 128 160 104 Z"/>
+<path d="M166 184 L152 270 Q200 286 248 270 L234 184"/>
+<path d="M152 270 l-6 12 M248 270 l6 12"/>
+<path d="M172 190 C150 184 136 196 142 212 C148 224 162 216 174 208"/>
+<path d="M228 190 C250 184 264 196 258 212 C252 224 238 216 226 208"/>
+</g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M166 34 C172 30 176 34 176 44 M234 34 C228 30 224 34 224 44"/>
+<path d="M160 76 q10 -8 18 0 M222 76 q10 -8 18 0"/>
+<path d="M178 132 q10 -6 20 0 M202 132 q10 -6 20 0"/>
+<path d="M192 154 q8 8 16 0"/>
+<path d="M182 196 L200 210 L218 196 L210 244 L200 232 L190 244 Z"/>
+<path d="M164 232 l10 4 M236 232 l-10 4"/>
+<path d="M176 216 q24 12 48 0 M172 258 q28 10 56 0"/>
+<path d="M236 200 l10 -2 l4 10 l-10 2 Z"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="178" cy="136" r="3.5"/>
+<circle cx="218" cy="136" r="3.5"/>
+<circle cx="192" cy="156" r="2"/>
+<circle cx="208" cy="156" r="2"/>
+</g>
+<g fill="#FFFFFF" stroke="none">
+<circle cx="179" cy="135" r="1.5"/>
+<circle cx="219" cy="135" r="1.5"/>
+</g>
+</svg>

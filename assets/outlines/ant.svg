@@ -1,17 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-<g fill="none" stroke="#5A4638" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
-<circle cx="200" cy="92" r="30"/>
-<ellipse cx="200" cy="146" rx="24" ry="28"/>
-<ellipse cx="200" cy="210" rx="40" ry="38"/>
-<path d="M188 68 C180 44 164 36 152 32 M212 68 C220 44 236 36 248 32"/>
-<circle cx="152" cy="32" r="5"/><circle cx="248" cy="32" r="5"/>
-<path d="M178 138 C150 126 132 140 120 158 M222 138 C250 126 268 140 280 158"/>
-<path d="M176 158 C148 158 134 174 126 192 M224 158 C252 158 266 174 274 192"/>
-<path d="M172 220 C150 232 142 246 138 258 M228 220 C250 232 258 246 262 258"/>
-<circle cx="189" cy="88" r="3" fill="#5A4638" stroke="none"/>
-<circle cx="211" cy="88" r="3" fill="#5A4638" stroke="none"/>
-<path d="M190 102 Q200 110 210 102"/>
-<path d="M176 202 Q200 190 224 202 M172 216 Q200 204 228 216"/>
+<title>小蚂蚁</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200 92 C222 92 236 108 236 126 C236 144 222 156 200 156 C178 156 164 144 164 126 C164 108 178 92 200 92 Z"/>
+<path d="M200 160 C218 160 232 172 232 188 C232 204 218 214 200 214 C182 214 168 204 168 188 C168 172 182 160 200 160 Z"/>
+<path d="M200 218 C224 218 244 238 244 260 C244 280 226 292 200 292 C174 292 156 280 156 260 C156 238 176 218 200 218 Z"/>
+<path d="M188 96 C178 74 168 60 156 56 M212 96 C222 74 232 60 244 56"/>
+<path d="M156 56 q-10 -6 -14 -14 M244 56 q10 -6 14 -14"/>
+<path d="M170 178 L132 166 M170 196 L128 202 M230 178 L268 166 M230 196 L272 202"/>
+<path d="M164 248 L126 238 M236 248 L274 238"/>
 </g>
-<g fill="#F6C9D8" stroke="none"><ellipse cx="172" cy="98" rx="7" ry="4"/><ellipse cx="228" cy="98" rx="7" ry="4"/></g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M188 126 q8 -6 14 0 M198 126 q8 -6 14 0"/>
+<path d="M190 146 q10 6 20 0"/>
+<path d="M186 188 q14 -8 28 0 M186 204 q14 -8 28 0"/>
+<path d="M184 262 q16 -8 32 0 M182 278 q18 -8 36 0"/>
+<path d="M166 126 q-4 -6 -8 -4 M234 126 q4 -6 8 -4"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="190" cy="126" r="2.5"/>
+<circle cx="210" cy="126" r="2.5"/>
+</g>
 </svg>

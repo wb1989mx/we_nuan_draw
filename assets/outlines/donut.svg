@@ -1,14 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-<g fill="none" stroke="#5A4638" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
-<circle cx="200" cy="150" r="106"/>
-<circle cx="200" cy="150" r="36"/>
-<path d="M108 96 q12 -14 26 -4 q12 -14 26 0 q14 -12 26 2 q14 -12 28 2 q14 -12 28 0 q12 -12 24 2 q14 -6 22 8"/>
-<path d="M116 206 q12 12 26 4 q12 12 26 2 q14 10 26 0 q14 10 28 -2 q14 8 26 -4 q14 8 26 -4 q12 4 20 -10"/>
-<path d="M112 148 q10 8 20 0 M264 102 q8 8 16 0 M170 232 q10 8 20 0"/>
-<path d="M150 112 l10 10 M186 100 l8 12 M226 106 l10 10 M256 130 l12 4 M246 180 l10 -8 M206 204 l8 -12 M166 194 l10 -8 M130 172 l12 -4"/>
-<circle cx="148" cy="150" r="4"/><circle cx="200" cy="126" r="4"/><circle cx="252" cy="156" r="4"/><circle cx="188" cy="182" r="4"/>
-<path d="M74 276 Q200 290 326 276"/>
+<title>甜甜圈</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200 88 C258 88 304 130 304 182 C304 234 258 274 200 274 C142 274 96 234 96 182 C96 130 142 88 200 88 Z"/>
+<path d="M200 148 C226 148 246 164 246 182 C246 200 226 216 200 216 C174 216 154 200 154 182 C154 164 174 148 200 148 Z"/>
+<path d="M104 158 C126 126 160 112 200 112 C240 112 274 126 296 158 C282 146 262 140 244 146 C228 152 220 166 200 166 C180 166 172 152 156 146 C138 140 118 146 104 158 Z"/>
+<path d="M112 214 C132 240 164 252 200 252 C236 252 268 240 288 214"/>
 </g>
-<g fill="#F6C9D8" stroke="none" opacity="0.55"><circle cx="200" cy="150" r="106"/><circle cx="200" cy="150" r="36"/></g>
-<g fill="#FBE7A1" stroke="none"><circle cx="148" cy="150" r="4"/><circle cx="200" cy="126" r="4"/><circle cx="252" cy="156" r="4"/><circle cx="188" cy="182" r="4"/></g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M118 130 l8 12 M152 118 l4 14 M190 118 l0 14 M228 120 l-4 14 M264 132 l-8 12"/>
+<path d="M126 236 l10 -8 M160 250 l6 -10 M200 256 l0 -12 M240 250 l-6 -10 M274 236 l-10 -8"/>
+<path d="M176 184 q8 -6 14 0 M210 184 q8 -6 14 0"/>
+<path d="M188 200 q12 8 24 0"/>
+<path d="M96 182 q0 -6 2 -12 M304 182 q0 -6 -2 -12"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="182" cy="186" r="2.5"/>
+<circle cx="218" cy="186" r="2.5"/>
+</g>
 </svg>

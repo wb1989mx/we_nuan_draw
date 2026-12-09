@@ -1,19 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-<g fill="none" stroke="#5A4638" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M200 60 C268 60 322 102 322 160 C322 218 268 260 200 260 C132 260 78 218 78 160 C78 102 132 60 200 60 Z"/>
-<path d="M322 132 C300 118 282 130 282 150 C282 170 302 178 320 168"/>
-<path d="M320 168 C304 184 290 178 286 190 C282 202 296 214 310 208"/>
-<circle cx="156" cy="112" r="14" fill="#BA7517"/>
-<circle cx="228" cy="102" r="12" fill="#BA7517"/>
-<circle cx="272" cy="146" r="15" fill="#BA7517"/>
-<circle cx="190" cy="156" r="13" fill="#BA7517"/>
-<circle cx="128" cy="180" r="12" fill="#BA7517"/>
-<circle cx="236" cy="206" r="14" fill="#BA7517"/>
-<circle cx="166" cy="222" r="10" fill="#BA7517"/>
-<circle cx="292" cy="196" r="6"/><circle cx="114" cy="132" r="6"/>
-<path d="M118 92 q8 -10 16 -4 M250 232 q8 10 16 4 M96 208 q6 8 12 4"/>
-<path d="M74 278 Q200 292 326 278"/>
+<title>小饼干</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200 58 C266 58 312 104 312 168 C312 232 266 278 200 278 C134 278 88 232 88 168 C88 104 134 58 200 58 Z"/>
+<path d="M140 104 q10 -8 20 0 M186 92 q10 -8 20 0 M236 102 q10 -8 20 0"/>
+<path d="M122 152 q10 -8 20 0 M264 150 q10 -8 20 0"/>
+<path d="M132 214 q10 -8 20 0 M250 216 q10 -8 20 0"/>
+<path d="M178 244 q10 -8 20 0"/>
 </g>
-<g fill="#FBE7A1" stroke="none" opacity="0.32"><path d="M200 60 C268 60 322 102 322 160 C322 218 268 260 200 260 C132 260 78 218 78 160 C78 102 132 60 200 60 Z"/></g>
-<g fill="#BA7517" stroke="none" opacity="0.5"><circle cx="156" cy="112" r="14"/><circle cx="228" cy="102" r="12"/><circle cx="272" cy="146" r="15"/><circle cx="190" cy="156" r="13"/><circle cx="128" cy="180" r="12"/><circle cx="236" cy="206" r="14"/><circle cx="166" cy="222" r="10"/></g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M164 146 q10 -8 18 0 M218 146 q10 -8 18 0"/>
+<path d="M182 176 q18 14 36 0"/>
+<path d="M158 192 q6 -6 12 0 M230 192 q6 -6 12 0"/>
+<path d="M104 174 q8 8 16 0 M280 174 q-8 8 -16 0"/>
+<path d="M176 118 q24 -8 48 0"/>
+<path d="M160 258 q40 10 80 0"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="172" cy="148" r="3"/>
+<circle cx="226" cy="148" r="3"/>
+<circle cx="150" cy="118" r="5"/>
+<circle cx="250" cy="116" r="5"/>
+<circle cx="200" cy="212" r="5"/>
+<circle cx="124" cy="188" r="4"/>
+<circle cx="276" cy="190" r="4"/>
+</g>
 </svg>

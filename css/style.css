@@ -136,6 +136,16 @@ body { overflow: hidden; }
 .stage-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; padding: 4px 6px 10px; }
 .stage-name { font-size: 20px; font-weight: 700; }
 .stage-fact { color: var(--muted); font-size: 14px; }
+.work-name {
+  margin-left: auto;
+  color: #B85C1E;
+  font-size: 14px;
+  font-weight: 600;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
 
 .canvas-wrap {
   flex: 1;

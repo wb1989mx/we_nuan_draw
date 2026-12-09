@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<title>库洛米</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M138 106 C132 68 146 38 200 36 C254 38 268 68 262 106"/>
+<path d="M142 100 C124 74 124 44 138 30 C152 44 158 72 156 98"/>
+<path d="M258 100 C276 74 276 44 262 30 C248 44 242 72 244 98"/>
+<path d="M150 104 C150 158 168 192 200 192 C232 192 250 158 250 104 C236 128 164 128 150 104 Z"/>
+<path d="M156 188 L144 264 Q200 280 256 264 L244 188"/>
+<path d="M144 264 q-16 8 -14 20 q18 6 30 -4 M256 264 q16 8 14 20 q-18 6 -30 -4"/>
+<path d="M168 186 C150 178 136 190 140 204 C146 216 160 210 170 202"/>
+<path d="M232 186 C250 178 264 190 260 204 C254 216 240 210 230 202"/>
+</g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200 36 C196 18 204 8 214 10 C222 20 214 32 204 38"/>
+<path d="M176 66 m-14 0 a14 14 0 1 0 28 0 a14 14 0 1 0 -28 0"/>
+<path d="M224 66 m-14 0 a14 14 0 1 0 28 0 a14 14 0 1 0 -28 0"/>
+<path d="M168 64 q8 -6 16 0 M216 64 q8 -6 16 0"/>
+<path d="M186 92 q14 10 28 0"/>
+<path d="M178 222 q22 10 44 0 M172 244 q28 12 56 0"/>
+<path d="M150 272 q50 14 100 0"/>
+<path d="M190 60 q10 -6 20 0"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="176" cy="68" r="3"/>
+<circle cx="224" cy="68" r="3"/>
+<circle cx="192" cy="54" r="2"/>
+<circle cx="208" cy="54" r="2"/>
+</g>
+</svg>

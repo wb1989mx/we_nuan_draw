@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<title>电气小鼠</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M152 96 C136 62 140 32 154 30 C168 40 174 70 172 96"/>
+<path d="M248 96 C264 62 260 32 246 30 C232 40 226 70 228 96"/>
+<path d="M154 92 C154 148 172 182 200 182 C228 182 246 148 246 92 C228 118 172 118 154 92 Z"/>
+<path d="M166 180 L156 262 Q200 276 244 262 L234 180"/>
+<path d="M244 240 C272 232 292 244 288 258 C284 270 266 268 262 258 L276 258 L262 244 Z"/>
+<path d="M160 258 q-14 8 -12 18 q16 4 24 -4 M240 258 q14 8 12 18 q-16 4 -24 -4"/>
+</g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M158 48 C166 44 172 48 172 58 M242 48 C234 44 228 48 228 58"/>
+<path d="M160 92 q12 -10 24 -2 M216 90 q12 -8 24 2"/>
+<path d="M168 128 q14 -12 28 0 M204 128 q14 -12 28 0"/>
+<path d="M190 154 q10 12 20 0"/>
+<path d="M164 150 q-6 6 0 12 M236 150 q6 6 0 12"/>
+<path d="M176 204 q24 10 48 0 M172 238 q28 10 56 0"/>
+<path d="M198 186 l4 8 l-6 8 l6 8"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="176" cy="130" r="4"/>
+<circle cx="224" cy="130" r="4"/>
+<circle cx="186" cy="156" r="2"/>
+<circle cx="214" cy="156" r="2"/>
+<circle cx="160" cy="148" r="5"/>
+<circle cx="240" cy="148" r="5"/>
+</g>
+<g fill="#FFFFFF" stroke="none">
+<circle cx="177" cy="129" r="1.5"/>
+<circle cx="225" cy="129" r="1.5"/>
+</g>
+</svg>

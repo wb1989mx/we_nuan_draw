@@ -20,7 +20,8 @@
   function withPng(board, callback) {
     board.toBlob(function (blob) {
       if (!blob) { callback(null, null); return; }
-      var filename = safeName(document.getElementById('work-title') ? document.getElementById('work-title').value : '') + '.png';
+      var nameEl = document.getElementById('work-name');
+      var filename = safeName(nameEl ? nameEl.textContent : '') + '.png';
       var file = new File([blob], filename, { type: 'image/png' });
       callback(blob, file);
     });

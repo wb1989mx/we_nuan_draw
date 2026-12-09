@@ -1,16 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-<g fill="none" stroke="#5A4638" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M282 92 C292 58 262 44 244 64 C228 82 240 100 252 112 C230 126 204 146 188 166"/>
-<path d="M282 92 L300 94 L286 104"/>
-<circle cx="250" cy="62" r="4" fill="#5A4638" stroke="none"/>
-<path d="M256 72 C268 78 278 78 288 72"/>
-<path d="M188 166 C154 160 122 176 118 208 C114 238 146 258 182 250 C216 242 232 218 224 190"/>
-<path d="M198 174 C176 194 146 200 130 190 C138 214 178 222 208 202"/>
-<path d="M150 200 q14 8 24 0 M144 214 q14 8 24 0 M156 182 q14 8 24 0"/>
-<path d="M176 250 L172 282 L156 288 M196 246 L200 280 L216 286"/>
-<path d="M100 290 C160 282 250 282 306 290"/>
-<path d="M96 272 q16 -8 30 0 M280 268 q16 -8 30 0"/>
+<title>火烈鸟</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M226 96 C214 66 190 52 172 64 C156 76 160 102 178 110 C196 118 214 108 220 96"/>
+<path d="M220 94 C234 110 240 134 234 158 C228 182 216 200 208 216"/>
+<path d="M208 216 C190 202 164 204 148 220 C132 236 136 260 156 270 C178 280 208 270 220 250 C230 234 222 222 208 216"/>
+<path d="M172 64 C168 48 178 34 190 36 C198 42 194 54 186 60"/>
+<path d="M156 270 L152 288 M188 272 L192 288"/>
+<path d="M140 288 q12 6 24 0 M180 288 q12 6 24 0"/>
+<path d="M208 216 q-24 -8 -44 4"/>
 </g>
-<g fill="#F6C9D8" stroke="none" opacity="0.55"><path d="M188 166 C154 160 122 176 118 208 C114 238 146 258 182 250 C216 242 232 218 224 190 Z"/></g>
-<g fill="#FBE7A1" stroke="none"><circle cx="334" cy="140" r="4"/><circle cx="88" cy="150" r="3"/><circle cx="318" cy="216" r="3"/></g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M178 82 q8 -4 14 2 M196 84 q8 -4 14 2"/>
+<path d="M162 232 q14 -8 26 0 M166 250 q14 -6 26 2"/>
+<path d="M186 236 q16 -6 28 4 M182 258 q16 -4 28 6"/>
+<path d="M148 264 q40 12 72 -2"/>
+<path d="M232 118 q8 6 6 16 M230 146 q8 6 6 16"/>
+<path d="M186 38 q6 -4 10 2"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="184" cy="84" r="2.5"/>
+</g>
 </svg>

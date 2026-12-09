@@ -1,14 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-<g fill="none" stroke="#5A4638" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<circle cx="136" cy="92" r="34"/>
-<circle cx="264" cy="92" r="34"/>
-<ellipse cx="200" cy="164" rx="100" ry="90"/>
-<ellipse cx="162" cy="154" rx="28" ry="34" transform="rotate(-18 162 154)"/>
-<ellipse cx="238" cy="154" rx="28" ry="34" transform="rotate(18 238 154)"/>
-<circle cx="166" cy="152" r="7"/>
-<circle cx="234" cy="152" r="7"/>
-<ellipse cx="200" cy="190" rx="14" ry="10"/>
-<path d="M200 200 C194 214 180 214 176 204 M200 200 C206 214 220 214 224 204"/>
-<path d="M140 196 L112 190 M260 196 L288 190"/>
+<title>大熊猫</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M144 106 C130 78 138 48 158 50 C174 54 180 82 176 104"/>
+<path d="M256 106 C270 78 262 48 242 50 C226 54 220 82 224 104"/>
+<path d="M150 100 C150 154 170 188 200 188 C230 188 250 154 250 100 C230 128 170 128 150 100 Z"/>
+<path d="M162 186 C136 198 124 228 134 254 C144 276 172 282 200 282 C228 282 256 276 266 254 C276 228 264 198 238 186"/>
+<path d="M164 226 C146 222 138 234 144 244 C150 252 160 244 168 238"/>
+<path d="M236 226 C254 222 262 234 256 244 C250 252 240 244 232 238"/>
+<path d="M158 270 q-12 6 -10 16 q14 4 20 -6 M242 270 q12 6 10 16 q-14 4 -20 -6"/>
+<path d="M310 282 C312 232 308 176 300 128"/>
+</g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M156 122 C156 110 168 106 178 114 C188 122 186 140 174 142 C162 144 156 134 156 122 Z"/>
+<path d="M244 122 C244 110 232 106 222 114 C212 122 214 140 226 142 C238 144 244 134 244 122 Z"/>
+<path d="M188 150 q12 8 24 0"/>
+<path d="M176 204 q24 10 48 0 M172 246 q28 10 56 0"/>
+<path d="M302 172 l16 -10 M302 196 l16 -10 M302 220 l16 -10"/>
+<path d="M286 140 q14 -8 28 0 M286 160 q14 -8 28 0"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="168" cy="124" r="4"/>
+<circle cx="232" cy="124" r="4"/>
+<circle cx="192" cy="152" r="2.5"/>
 </g>
 </svg>

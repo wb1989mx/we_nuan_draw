@@ -1,20 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-<g fill="none" stroke="#5A4638" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M158 90 C148 60 140 40 122 26 M158 90 C152 64 160 44 174 30 M174 34 C182 46 190 48 198 44"/>
-<path d="M242 90 C252 60 260 40 278 26 M242 90 C248 64 240 44 226 30 M226 34 C218 46 210 48 202 44"/>
-<ellipse cx="140" cy="104" rx="26" ry="14" transform="rotate(-24 140 104)"/>
-<ellipse cx="260" cy="104" rx="26" ry="14" transform="rotate(24 260 104)"/>
-<path d="M150 128 C150 88 250 88 250 128 C250 186 226 220 200 220 C174 220 150 186 150 128 Z"/>
-<ellipse cx="200" cy="216" rx="24" ry="18"/>
-<circle cx="182" cy="210" r="3" fill="#5A4638" stroke="none"/>
-<circle cx="218" cy="210" r="3" fill="#5A4638" stroke="none"/>
-<path d="M190 220 Q200 228 210 220"/>
-<circle cx="178" cy="142" r="9"/><circle cx="222" cy="142" r="9"/>
-<circle cx="176" cy="140" r="3" fill="#FFFFFF" stroke="none"/>
-<circle cx="220" cy="140" r="3" fill="#FFFFFF" stroke="none"/>
-<path d="M166 128 q12 -10 24 0 M210 128 q12 -10 24 0"/>
-<path d="M162 122 q10 -12 20 -8 M218 114 q10 -4 20 8"/>
+<title>梅花鹿</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M168 112 C154 84 152 50 166 46 C180 48 188 78 184 110"/>
+<path d="M232 112 C246 84 248 50 234 46 C220 48 212 78 216 110"/>
+<path d="M174 48 C164 32 148 28 140 16 M182 48 C186 30 196 24 202 12"/>
+<path d="M226 48 C236 32 252 28 260 16 M218 48 C214 30 204 24 198 12"/>
+<path d="M158 104 C158 152 174 184 200 184 C226 184 242 152 242 104 C224 130 176 130 158 104 Z"/>
+<path d="M166 182 C144 194 134 220 142 244 C150 264 174 270 200 270 C226 270 250 264 258 244 C266 220 256 194 234 182"/>
+<path d="M156 268 L152 288 M176 272 L176 290 M224 272 L224 290 M244 268 L248 288"/>
+<path d="M142 242 C120 238 112 250 118 260 C124 268 136 262 140 254"/>
 </g>
-<g fill="#F6C9D8" stroke="none"><ellipse cx="164" cy="170" rx="9" ry="5"/><ellipse cx="236" cy="170" rx="9" ry="5"/></g>
-<g fill="#FFFFFF" stroke="#C9A98A" stroke-width="2"><circle cx="200" cy="116" r="5"/><circle cx="168" cy="190" r="5"/><circle cx="232" cy="190" r="5"/><circle cx="200" cy="164" r="4"/></g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M168 130 q10 -8 20 0 M212 130 q10 -8 20 0"/>
+<path d="M188 156 q12 8 24 0"/>
+<path d="M166 206 q6 -6 12 0 M198 214 q6 -6 12 0 M224 204 q6 -6 12 0"/>
+<path d="M158 232 q6 -6 12 0 M208 242 q6 -6 12 0 M234 230 q6 -6 12 0"/>
+<path d="M172 250 q6 -6 12 0 M218 258 q6 -6 12 0"/>
+<path d="M178 194 q22 8 44 0"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="178" cy="132" r="3.5"/>
+<circle cx="222" cy="132" r="3.5"/>
+<circle cx="192" cy="158" r="2"/>
+<circle cx="208" cy="158" r="2"/>
+</g>
+<g fill="#FFFFFF" stroke="none">
+<circle cx="179" cy="131" r="1.4"/>
+<circle cx="223" cy="131" r="1.4"/>
+</g>
 </svg>

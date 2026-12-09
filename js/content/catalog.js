@@ -2,6 +2,7 @@
   'use strict';
 
   var THEMES = [
+    { id: 'cartoon', title: '卡通明星', hint: '认识的动画角色', color: '#E24B4A' },
     { id: 'fantasy', title: '梦幻王国', hint: '独角兽和魔法', color: '#A6539E' },
     { id: 'animal', title: '小动物', hint: '毛茸茸的朋友', color: '#D85A30' },
     { id: 'sweet', title: '甜品屋', hint: '甜甜的下午茶', color: '#D4537E' },
@@ -17,6 +18,62 @@
   ];
 
   var MATERIALS = [
+    {
+      id: 'nailong', theme: 'cartoon', title: '奶龙',
+      outline: './assets/outlines/nailong.svg',
+      palette: ['#FBE7A1', '#EF9F27', '#F6C9D8', '#85B7EB'],
+      brushes: ['crayon', 'marker', 'glitter'],
+      fact: '奶龙是一只圆滚滚的小恐龙。', difficulty: 1
+    },
+    {
+      id: 'kuromi', theme: 'cartoon', title: '库洛米',
+      outline: './assets/outlines/kuromi.svg',
+      palette: ['#2C2C2A', '#D4537E', '#F6C9D8', '#B79ACF'],
+      brushes: ['crayon', 'glitter'],
+      fact: '库洛米爱戴一顶小黑帽。', difficulty: 1
+    },
+    {
+      id: 'judy', theme: 'cartoon', title: '兔子警官',
+      outline: './assets/outlines/judy.svg',
+      palette: ['#B79ACF', '#85B7EB', '#FBE7A1', '#F6C9D8'],
+      brushes: ['marker', 'crayon'],
+      fact: '兔子警官有一对长长的大耳朵。', difficulty: 1
+    },
+    {
+      id: 'pika', theme: 'cartoon', title: '电气小鼠',
+      outline: './assets/outlines/pika.svg',
+      palette: ['#FBE7A1', '#E24B4A', '#2C2C2A', '#85B7EB'],
+      brushes: ['crayon', 'glitter'],
+      fact: '电气小鼠的尾巴像一道闪电。', difficulty: 1
+    },
+    {
+      id: 'cinnamoroll', theme: 'cartoon', title: '云朵小狗',
+      outline: './assets/outlines/cinnamoroll.svg',
+      palette: ['#FFFFFF', '#85B7EB', '#F6C9D8', '#FBE7A1'],
+      brushes: ['watercolor', 'crayon'],
+      fact: '云朵小狗的大耳朵像两片云。', difficulty: 1
+    },
+    {
+      id: 'melody', theme: 'cartoon', title: '粉帽小兔',
+      outline: './assets/outlines/melody.svg',
+      palette: ['#F6C9D8', '#FFFFFF', '#FBE7A1', '#85B7EB'],
+      brushes: ['watercolor', 'glitter'],
+      fact: '粉帽小兔最喜欢它的小粉帽。', difficulty: 1
+    },
+    {
+      id: 'cloudpup', theme: 'cartoon', title: '卷尾小狗',
+      outline: './assets/outlines/cloudpup.svg',
+      palette: ['#FFFFFF', '#FBE7A1', '#85B7EB', '#F6C9D8'],
+      brushes: ['crayon', 'watercolor'],
+      fact: '小狗的尾巴卷起来像一朵云。', difficulty: 2
+    },
+    {
+      id: 'starbear', theme: 'cartoon', title: '星星小熊',
+      outline: './assets/outlines/starbear.svg',
+      palette: ['#D8B48C', '#FBE7A1', '#F6C9D8', '#85B7EB'],
+      brushes: ['crayon', 'marker'],
+      fact: '小熊头顶有一颗亮亮的星星。', difficulty: 1
+    },
     {
       id: 'unicorn', theme: 'fantasy', title: '独角兽',
       outline: './assets/outlines/unicorn.svg',
