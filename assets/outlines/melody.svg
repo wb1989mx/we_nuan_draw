@@ -1,20 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-<g fill="none" stroke="#4A3B32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<ellipse cx="162" cy="82" rx="16" ry="40" transform="rotate(-12 162 82)"/>
-<ellipse cx="238" cy="82" rx="16" ry="40" transform="rotate(12 238 82)"/>
-<path d="M146 116 C140 84 166 66 200 66 C234 66 260 84 254 116"/>
-<path d="M144 110 Q200 88 256 110 L256 124 Q200 104 144 124 Z"/>
-<path d="M152 124 C152 94 174 82 200 82 C226 82 248 94 248 124 C248 168 226 196 200 196 C174 196 152 168 152 124 Z"/>
-<circle cx="180" cy="130" r="8"/><circle cx="220" cy="130" r="8"/>
-<circle cx="178" cy="127" r="3" fill="#FFFFFF" stroke="none"/>
-<circle cx="218" cy="127" r="3" fill="#FFFFFF" stroke="none"/>
-<ellipse cx="200" cy="156" rx="6" ry="4" fill="#F6C9D8" stroke="none"/>
-<path d="M190 168 Q200 178 210 168"/>
-<path d="M164 196 C142 220 136 252 144 278 L256 278 C264 252 258 220 236 196"/>
-<circle cx="200" cy="236" r="14"/>
-<path d="M192 236 l6 6 12 -14"/>
-<path d="M150 216 C130 208 122 190 132 180 C142 170 156 184 150 196 M250 216 C270 208 278 190 268 180 C258 170 244 184 250 196"/>
+<title>粉帽小兔</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M158 104 C150 56 152 24 166 20 C180 26 182 72 178 104"/>
+<path d="M222 104 C218 72 220 26 234 20 C248 24 250 56 242 104"/>
+<path d="M154 104 C152 156 170 190 200 190 C230 190 248 156 246 104 C228 130 172 130 154 104 Z"/>
+<path d="M166 188 L156 266 Q200 280 244 266 L234 188"/>
+<path d="M150 100 C150 64 172 46 200 46 C228 46 250 64 250 100 Z"/>
+<path d="M200 46 C202 22 214 12 226 16 C236 24 228 40 212 48"/>
+<path d="M156 262 q-14 8 -12 18 q16 4 24 -4 M244 262 q14 8 12 18 q-16 4 -24 -4"/>
 </g>
-<g fill="#F6C9D8" stroke="none" opacity="0.6"><path d="M144 110 Q200 88 256 110 L256 124 Q200 104 144 124 Z"/></g>
-<g fill="#FFFFFF" stroke="none" opacity="0.55"><path d="M152 124 C152 94 174 82 200 82 C226 82 248 94 248 124 C248 168 226 196 200 196 C174 196 152 168 152 124 Z"/></g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M164 36 C170 32 176 36 176 46 M236 36 C230 32 224 36 224 46"/>
+<path d="M166 78 q12 -8 22 0 M212 78 q12 -8 22 0"/>
+<path d="M162 132 q12 -8 24 0 M214 132 q12 -8 24 0"/>
+<path d="M188 156 q12 10 24 0"/>
+<path d="M176 210 q24 10 48 0 M172 242 q28 10 56 0"/>
+<path d="M200 116 l-14 -8 l0 16 Z M200 116 l14 -8 l0 16 Z"/>
+<path d="M154 96 q46 10 92 0"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="176" cy="134" r="3.5"/>
+<circle cx="224" cy="134" r="3.5"/>
+<circle cx="190" cy="158" r="2"/>
+<circle cx="210" cy="158" r="2"/>
+</g>
+<g fill="#FFFFFF" stroke="none">
+<circle cx="177" cy="133" r="1.4"/>
+<circle cx="225" cy="133" r="1.4"/>
+</g>
 </svg>

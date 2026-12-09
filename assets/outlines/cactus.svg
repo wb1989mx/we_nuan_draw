@@ -1,11 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-<g fill="none" stroke="#5A4638" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M172 240 L172 92 C172 64 228 64 228 92 L228 240"/>
-<path d="M172 168 C142 168 132 150 132 128 L132 112 C132 100 148 100 148 112 L148 128"/>
-<path d="M228 190 C258 190 268 172 268 150 L268 132 C268 120 252 120 252 132 L252 148"/>
-<path d="M160 260 L240 260 L232 218 L168 218 Z"/>
-<path d="M186 110 L186 96 M200 134 L200 120 M214 110 L214 96 M186 190 L186 176 M214 190 L214 176"/>
-<path d="M140 152 L128 152 M260 174 L272 174"/>
-<path d="M124 268 L276 268"/>
+<title>仙人掌</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200 78 C232 78 250 100 250 138 L250 260 Q200 274 150 260 L150 138 C150 100 168 78 200 78 Z"/>
+<path d="M150 170 C122 164 104 148 104 124 C104 106 116 96 130 100 C142 104 146 118 146 134"/>
+<path d="M250 156 C278 150 296 134 296 110 C296 92 284 82 270 86 C258 90 254 104 254 120"/>
+<path d="M150 260 Q200 274 250 260 L250 272 Q200 288 150 272 Z"/>
+<path d="M200 78 C196 58 202 44 212 42 C222 46 218 64 206 78"/>
+</g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M170 112 l-8 -10 M186 104 l-4 -12 M214 106 l4 -12 M230 114 l8 -10"/>
+<path d="M168 148 l-8 -10 M232 148 l8 -10 M168 184 l-8 -10 M232 184 l8 -10"/>
+<path d="M168 220 l-8 -10 M232 220 l8 -10 M184 246 l-4 -12 M216 246 l4 -12"/>
+<path d="M118 110 l-8 -8 M124 128 l-10 -4 M282 96 l8 -8 M276 114 l10 -4"/>
+<path d="M180 62 q20 -8 40 0 M170 70 q30 -10 60 0"/>
+<path d="M162 264 q38 12 76 0"/>
 </g>
 </svg>

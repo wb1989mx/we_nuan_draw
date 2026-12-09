@@ -1,13 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-<g fill="none" stroke="#5A4638" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M120 110 L112 56 L166 84"/>
-<path d="M280 110 L288 56 L234 84"/>
-<ellipse cx="200" cy="156" rx="96" ry="82"/>
-<path d="M154 148 C162 138 178 138 186 148"/>
-<path d="M214 148 C222 138 238 138 246 148"/>
-<path d="M190 172 L210 172 L200 184 Z"/>
-<path d="M200 184 C196 196 184 198 178 190 M200 184 C204 196 216 198 222 190"/>
-<path d="M150 170 L100 162 M150 182 L102 186 M250 170 L300 162 M250 182 L298 186"/>
-<path d="M292 210 C330 214 344 246 326 262 C312 274 292 266 292 250"/>
+<title>小花猫</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M146 108 C138 74 146 46 162 44 C176 50 182 76 180 104"/>
+<path d="M254 108 C262 74 254 46 238 44 C224 50 218 76 220 104"/>
+<path d="M152 100 C152 152 172 186 200 186 C228 186 248 152 248 100 C228 128 172 128 152 100 Z"/>
+<path d="M164 184 C138 196 126 226 136 252 C146 274 174 280 200 280 C226 280 254 274 264 252 C274 226 262 196 236 184"/>
+<path d="M264 252 C296 246 314 222 306 198 C300 180 280 184 276 198"/>
+<path d="M152 272 q-12 6 -10 16 q14 4 20 -6 M248 272 q12 6 10 16 q-14 4 -20 -6"/>
+<path d="M164 224 C146 220 138 232 144 242 C150 250 160 242 168 236"/>
+<path d="M236 224 C254 220 262 232 256 242 C250 250 240 242 232 236"/>
+</g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M158 68 C170 64 178 70 178 82 M242 68 C230 64 222 70 222 82"/>
+<path d="M166 124 q10 -8 20 0 M214 124 q10 -8 20 0"/>
+<path d="M188 148 q12 10 24 0"/>
+<path d="M148 152 l-26 -6 M146 162 l-28 4 M252 152 l26 -6 M254 162 l28 4"/>
+<path d="M180 94 l6 -10 l6 10 M214 94 l6 -10 l6 10"/>
+<path d="M176 206 q24 10 48 0 M170 250 q30 10 60 0"/>
+<path d="M284 208 q12 -6 20 2 M288 226 q12 -4 18 4"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="176" cy="126" r="3.5"/>
+<circle cx="224" cy="126" r="3.5"/>
+<circle cx="192" cy="150" r="2.5"/>
+</g>
+<g fill="#FFFFFF" stroke="none">
+<circle cx="177" cy="125" r="1.4"/>
+<circle cx="225" cy="125" r="1.4"/>
 </g>
 </svg>

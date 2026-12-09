@@ -1,16 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-<g fill="none" stroke="#5A4638" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<ellipse cx="215" cy="165" rx="92" ry="58"/>
-<path d="M175 112 C168 140 168 190 175 216"/>
-<path d="M215 107 C208 140 208 190 215 222"/>
-<path d="M255 114 C248 142 248 188 255 214"/>
-<path d="M126 150 C96 118 60 124 58 150 C56 176 100 186 130 168"/>
-<path d="M150 126 C132 90 100 84 90 102 C80 122 112 146 142 142"/>
-<circle cx="104" cy="165" r="34"/>
-<path d="M88 138 C80 120 70 116 62 116"/>
-<path d="M120 138 C128 120 138 116 146 116"/>
-<circle cx="94" cy="158" r="4"/>
-<path d="M112 176 C120 184 132 182 138 174"/>
-<path d="M306 172 L332 172 L332 200"/>
+<title>小蜜蜂</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200 92 C244 92 274 128 274 174 C274 222 242 252 200 252 C158 252 126 222 126 174 C126 128 156 92 200 92 Z"/>
+<path d="M158 106 C122 86 96 104 102 130 C108 152 138 148 160 134"/>
+<path d="M242 106 C278 86 304 104 298 130 C292 152 262 148 240 134"/>
+<path d="M186 92 C180 68 174 54 164 50 M214 92 C220 68 226 54 236 50"/>
+<path d="M164 50 q-8 -8 -14 -6 M236 50 q8 -8 14 -6"/>
+<path d="M200 252 L200 274 M190 252 L184 270 M210 252 L216 270"/>
+<path d="M118 174 q-20 6 -22 18 M282 174 q20 6 22 18"/>
+</g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M128 144 q72 18 144 0 M128 174 q72 18 144 0 M132 204 q68 16 136 0"/>
+<path d="M176 112 q10 -8 20 0 M204 112 q10 -8 20 0"/>
+<path d="M188 132 q12 8 24 0"/>
+<path d="M116 120 q12 -6 22 2 M284 120 q-12 -6 -22 2"/>
+<path d="M196 230 q8 6 16 0"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="184" cy="114" r="3"/>
+<circle cx="216" cy="114" r="3"/>
 </g>
 </svg>

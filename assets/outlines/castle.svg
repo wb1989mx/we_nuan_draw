@@ -1,21 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-<g fill="none" stroke="#5A4638" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M150 138 L150 92 L200 56 L250 92 L250 138"/>
-<path d="M116 160 L116 112 L150 86 L184 112 L184 160 Z"/>
-<path d="M216 160 L216 112 L250 86 L284 112 L284 160 Z"/>
-<path d="M150 92 L110 102 M250 92 L290 102"/>
-<path d="M200 56 L200 24 M200 24 L238 34 L200 44"/>
-<path d="M150 138 L250 138 L250 274 L150 274 Z"/>
-<path d="M116 160 L184 160 L184 274 L116 274 Z M216 160 L284 160 L284 274 L216 274 Z"/>
-<path d="M182 274 C182 226 190 208 200 208 C210 208 218 226 218 274"/>
-<circle cx="210" cy="248" r="4" fill="#FBE7A1" stroke="none"/>
-<path d="M166 182 C166 166 174 160 176 158 C178 160 186 166 186 182 Z M228 182 C228 166 236 160 238 158 C240 160 248 166 248 182 Z"/>
-<path d="M132 190 C132 174 140 168 142 166 C144 168 152 174 152 190 Z M248 190 C248 174 256 168 258 166 C260 168 268 174 268 190 Z"/>
-<path d="M172 222 L228 222 M130 230 L170 230 M230 230 L270 230"/>
-<path d="M92 276 C140 268 260 268 308 276"/>
-<path d="M64 76 q10 -14 24 -8 q10 -14 24 0 q14 -6 20 8 q-20 10 -80 6 Z"/>
-<path d="M296 108 q8 -12 20 -6 q8 -10 18 2 q12 -4 14 8 q-18 8 -54 4 Z"/>
+<title>糖果城堡</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110 262 L110 138 L150 138 L150 262 Z"/>
+<path d="M250 262 L250 138 L290 138 L290 262 Z"/>
+<path d="M150 262 L150 110 L250 110 L250 262 Z"/>
+<path d="M110 138 L130 96 L150 138 M250 138 L270 96 L290 138"/>
+<path d="M150 110 L200 62 L250 110"/>
+<path d="M182 262 L182 204 Q200 188 218 204 L218 262"/>
+<path d="M100 262 q100 14 200 0"/>
+<path d="M290 160 q26 8 20 30 q-8 16 -20 8"/>
 </g>
-<g fill="#F6C9D8" stroke="none" opacity="0.5"><path d="M150 138 L250 138 L250 274 L150 274 Z"/></g>
-<g fill="#FBE7A1" stroke="none"><path d="M330 196 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z"/><circle cx="72" cy="166" r="4"/></g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M112 154 q18 8 36 0 M252 154 q18 8 36 0"/>
+<path d="M152 128 q48 10 96 0 M152 156 q48 10 96 0"/>
+<path d="M160 186 q40 10 80 0 M160 214 q40 10 80 0"/>
+<path d="M118 182 q8 6 16 0 M266 182 q8 6 16 0"/>
+<path d="M196 84 l4 -8 l4 8 M132 120 l4 -8 l4 8 M272 120 l4 -8 l4 8"/>
+<path d="M188 262 q12 -10 12 -24 M212 262 q-12 -10 -12 -24"/>
+<path d="M200 68 C188 82 188 96 200 108 C212 96 212 82 200 68 Z"/>
+<path d="M104 262 q96 20 192 0"/>
+</g>
 </svg>

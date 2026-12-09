@@ -1,21 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
-<g fill="none" stroke="#4A3B32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M138 122 C104 96 88 130 106 164 C120 190 146 186 156 164"/>
-<path d="M262 122 C296 96 312 130 294 164 C280 190 254 186 244 164"/>
-<ellipse cx="200" cy="128" rx="58" ry="52"/>
-<ellipse cx="200" cy="136" rx="40" ry="34"/>
-<circle cx="182" cy="130" r="5"/><circle cx="218" cy="130" r="5"/>
-<circle cx="181" cy="128" r="2" fill="#FFFFFF" stroke="none"/>
-<circle cx="217" cy="128" r="2" fill="#FFFFFF" stroke="none"/>
-<ellipse cx="200" cy="148" rx="6" ry="4" fill="#F6C9D8" stroke="none"/>
-<path d="M192 156 Q200 164 208 156"/>
-<ellipse cx="166" cy="150" rx="7" ry="4" fill="#F6C9D8" stroke="none"/>
-<ellipse cx="234" cy="150" rx="7" ry="4" fill="#F6C9D8" stroke="none"/>
-<path d="M172 186 C150 202 140 234 150 262 L250 262 C260 234 250 202 228 186"/>
-<path d="M250 262 C282 262 292 236 276 224 C264 214 252 224 258 236"/>
-<path d="M178 262 L178 282 M222 262 L222 282"/>
-<path d="M164 282 q14 10 28 0 M208 282 q14 10 28 0"/>
+<title>云朵小狗</title>
+<g fill="none" stroke="#332E2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M148 116 C112 100 84 118 90 148 C94 170 118 172 138 160"/>
+<path d="M252 116 C288 100 316 118 310 148 C306 170 282 172 262 160"/>
+<path d="M148 112 C146 164 168 196 200 196 C232 196 254 164 252 112 C230 138 170 138 148 112 Z"/>
+<path d="M164 194 L156 264 Q200 278 244 264 L236 194"/>
+<path d="M244 244 C272 238 288 250 282 266 C276 278 258 274 256 262 C254 252 264 250 268 256"/>
+<path d="M150 170 C124 162 112 178 118 192 C124 204 140 200 152 190"/>
+<path d="M250 170 C276 162 288 178 282 192 C276 204 260 200 248 190"/>
+<path d="M160 262 q-12 6 -10 16 q14 4 20 -4 M240 262 q12 6 10 16 q-14 4 -20 -4"/>
 </g>
-<g fill="#FFFFFF" stroke="none" opacity="0.7"><ellipse cx="200" cy="128" rx="58" ry="52"/><ellipse cx="200" cy="136" rx="40" ry="34"/><path d="M172 186 C150 202 140 234 150 262 L250 262 C260 234 250 202 228 186 Z"/></g>
-<g fill="#85B7EB" stroke="none" opacity="0.5"><path d="M172 186 C150 202 140 234 150 262 L250 262 C260 234 250 202 228 186 Z"/></g>
+<g fill="none" stroke="#332E2B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M104 138 q12 -10 24 -2 M276 138 q-12 -10 -24 -2"/>
+<path d="M166 142 q12 -8 24 0 M210 142 q12 -8 24 0"/>
+<path d="M188 166 q12 8 24 0"/>
+<path d="M170 214 q30 12 60 0 M166 246 q34 12 68 0"/>
+<path d="M132 182 q10 -6 18 2 M268 182 q-10 -6 -18 2"/>
+</g>
+<g fill="#332E2B" stroke="none">
+<circle cx="176" cy="144" r="3.5"/>
+<circle cx="224" cy="144" r="3.5"/>
+<circle cx="192" cy="168" r="2.5"/>
+</g>
+<g fill="#FFFFFF" stroke="none">
+<circle cx="177" cy="143" r="1.4"/>
+<circle cx="225" cy="143" r="1.4"/>
+</g>
 </svg>
