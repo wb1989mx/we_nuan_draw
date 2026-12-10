@@ -69,15 +69,20 @@ body { overflow: hidden; }
 
 .theme-tab.active { border-color: var(--accent-dark); background: var(--accent); }
 
-.top-btn {
-  min-height: 52px;
-  min-width: 96px;
-  border-radius: 26px;
-  border: 2px solid var(--line);
-  background: var(--card);
-  color: var(--ink);
-  font-size: 17px;
-  font-weight: 600;
+.progress-badge {
+  margin-left: auto;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 24px;
+  border: 2px solid var(--accent);
+  background: #FFF0DA;
+  color: #B85C1E;
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 .workspace {
@@ -105,6 +110,7 @@ body { overflow: hidden; }
 .material-grid { display: grid; gap: 10px; }
 
 .mat {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -120,8 +126,25 @@ body { overflow: hidden; }
 }
 
 .mat.active { border-color: var(--accent-dark); background: #FFF0DA; }
-.mat img { width: 50px; height: 50px; flex: none; }
+.mat.done { border-color: #E8B84B; background: #FFF7DC; }
+.mat.done.active { border-color: var(--accent-dark); background: #FFF0DA; }
+.mat img { width: 50px; height: 50px; flex: none; border-radius: 10px; object-fit: contain; background: #FFF; }
 .mat small { display: block; color: var(--muted); font-size: 12px; }
+.mat.done small { color: #A66B00; }
+.done-mark {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #F5B921;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 22px;
+  text-align: center;
+}
 
 .stage {
   background: var(--card);
@@ -136,16 +159,18 @@ body { overflow: hidden; }
 .stage-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; padding: 4px 6px 10px; }
 .stage-name { font-size: 20px; font-weight: 700; }
 .stage-fact { color: var(--muted); font-size: 14px; }
-.work-name {
+.done-badge {
   margin-left: auto;
-  color: #B85C1E;
+  padding: 4px 12px;
+  border-radius: 16px;
+  border: 2px solid var(--line);
+  background: #F6F2EC;
+  color: var(--muted);
   font-size: 14px;
   font-weight: 600;
-  max-width: 220px;
-  overflow: hidden;
-  text-overflow: ellipsis;
   white-space: nowrap;
 }
+.done-badge.on { border-color: #E8B84B; background: #FFF3D6; color: #A66B00; }
 
 .canvas-wrap {
   flex: 1;
@@ -241,7 +266,6 @@ body { overflow: hidden; }
   max-height: 86vh;
   overflow: auto;
 }
-.modal-card.wide { max-width: 860px; }
 .modal-card h2 { margin: 0 0 12px; font-size: 22px; }
 .modal-card p { line-height: 1.7; }
 .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
@@ -261,12 +285,6 @@ body { overflow: hidden; }
 }
 
 .close { min-height: 48px; padding: 0 16px; border-radius: 14px; border: 2px solid var(--line); background: #FFF; font-size: 16px; }
-
-.album-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
-.album-item { border: 2px solid var(--line); border-radius: 16px; padding: 10px; background: #FFFDF8; }
-.album-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 10px; background: #FFF; }
-.album-item p { margin: 8px 0; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.album-item .act { min-height: 48px; min-width: 0; font-size: 15px; width: 100%; margin-top: 6px; }
 
 .toast {
   position: fixed;
