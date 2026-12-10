@@ -8,6 +8,7 @@
     color: '#D85A30',
     size: 0.035,
     board: null,
+    constrain: true,
     saveTimer: null,
     toastTimer: null,
     pendingMaterial: null
@@ -153,6 +154,7 @@
       materialId: state.material.id,
       title: autoName(),
       strokes: state.board.strokes,
+      constrain: state.constrain,
       thumb: thumbnail(),
       createdAt: Date.now()
     }).catch(function () { /* 存储不可用时静默 */ });
@@ -171,6 +173,7 @@
       materialId: state.material.id,
       title: autoName(),
       strokes: state.board.strokes,
+      constrain: state.constrain,
       thumb: thumbnail(),
       createdAt: Date.now()
     };
@@ -179,8 +182,19 @@
     }).catch(function () { toast('保存没成功，请再试一次'); });
   }
 
+  function renderConstrain() {
+    var b = $('btn-constrain');
+    if (!b) { return; }
+    b.classList.toggle('on', state.constrain);
+    b.setAttribute('aria-pressed', state.constrain ? 'true' : 'false');
+    b.textContent = state.constrain ? '✓ 只涂图案内' : '○ 自由涂色';
+  }
+
   function restore(record) {
     if (record.materialId) { selectMaterial(record.materialId, false); }
+    state.constrain = record.constrain !== false;
+    state.board.setConstrain(state.constrain);
+    renderConstrain();
     $('work-name').textContent = record.title || '我的画';
     state.board.loadStrokes(record.strokes);
     toast('画作已打开');
@@ -232,12 +246,20 @@
 
   function init() {
     state.board = new NS.DrawingBoard($('board'), { onChange: queueAutosave });
+    state.board.setConstrain(state.constrain);
+    renderConstrain();
 
     renderThemes();
     selectMaterial('nailong', false);
 
     $('btn-undo').onclick = function () { if (!state.board.undo()) { toast('没有可以撤销的啦'); } };
     $('btn-redo').onclick = function () { if (!state.board.redo()) { toast('没有可以重做的啦'); } };
+    $('btn-constrain').onclick = function () {
+      state.constrain = !state.constrain;
+      state.board.setConstrain(state.constrain);
+      renderConstrain();
+      toast(state.constrain ? '只能涂在图案里面啦' : '现在可以随便涂啦');
+    };
     $('btn-clear').onclick = function () { show('confirm-clear'); };
     $('clear-yes').onclick = function () { state.board.clear(); hide('confirm-clear'); toast('画板擦干净啦'); };
     $('btn-save-work').onclick = saveWork;
@@ -273,7 +295,8 @@
         state: state,
         board: function () { return state.board; },
         saveWork: saveWork,
-        openAlbum: openAlbum
+        openAlbum: openAlbum,
+        setConstrain: function (v) { state.constrain = !!v; state.board.setConstrain(state.constrain); renderConstrain(); }
       };
     }
 
