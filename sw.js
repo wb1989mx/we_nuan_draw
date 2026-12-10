@@ -1,4 +1,4 @@
-var CACHE = 'nuannuan-draw-v4';
+var CACHE = 'nuannuan-draw-v5';
 
 var ASSETS = [
   './',

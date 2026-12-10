@@ -52,7 +52,8 @@
     this.ink.width = this.canvas.width;
     this.ink.height = this.canvas.height;
     this.inkCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    if (this.bg && !this.mask) {
+    // 蒙版按 CSS 尺寸生成；布局变化后必须重建，否则裁剪会错位漏色
+    if (this.bg && (!this.mask || this.mask.width !== Math.round(this.cssW) || this.mask.height !== Math.round(this.cssH))) {
       try {
         var m = NS.Mask.build(this.bg, this.cssW, this.cssH);
         this.mask = m && m.ok ? m.canvas : null;
