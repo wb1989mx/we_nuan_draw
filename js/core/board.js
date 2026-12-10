@@ -10,6 +10,10 @@
     this.current = null;
     this.pointerId = null;
     this.bg = null;
+    this.mask = null;
+    this.constrain = true;
+    this.ink = document.createElement('canvas');
+    this.inkCtx = this.ink.getContext('2d');
     this.tool = 'crayon';
     this.color = '#D85A30';
     this.size = 0.035;
@@ -45,6 +49,15 @@
     this.canvas.width = Math.round(r.width * dpr);
     this.canvas.height = Math.round(r.height * dpr);
     this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    this.ink.width = this.canvas.width;
+    this.ink.height = this.canvas.height;
+    this.inkCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (this.bg && !this.mask) {
+      try {
+        var m = NS.Mask.build(this.bg, this.cssW, this.cssH);
+        this.mask = m && m.ok ? m.canvas : null;
+      } catch (err) { this.mask = null; }
+    }
     this.render();
   };
 
@@ -56,11 +69,25 @@
 
   DrawingBoard.prototype.setBackground = function (url) {
     var self = this;
+    this.mask = null;
     if (!url) { this.bg = null; this.render(); return; }
     var img = new Image();
-    img.onload = function () { self.bg = img; self.render(); };
-    img.onerror = function () { self.bg = null; self.render(); };
+    img.onload = function () {
+      self.bg = img;
+      // 蒙版从底图算一次并缓存；异步失败时退化为自由涂色，不影响作画
+      try {
+        var m = NS.Mask.build(img, self.cssW, self.cssH);
+        self.mask = m && m.ok ? m.canvas : null;
+      } catch (err) { self.mask = null; }
+      self.render();
+    };
+    img.onerror = function () { self.bg = null; self.mask = null; self.render(); };
     img.src = url;
+  };
+
+  DrawingBoard.prototype.setConstrain = function (on) {
+    this.constrain = !!on;
+    this.render();
   };
 
   DrawingBoard.prototype._down = function (e) {
@@ -120,11 +147,37 @@
       var dh = bh * scale;
       ctx.drawImage(this.bg, (w - dw) / 2, (h - dh) / 2, dw, dh);
     }
+    var clipped = this.constrain && this.mask;
+    var ictx = this.inkCtx;
+    if (clipped) {
+      ictx.clearRect(0, 0, w, h);
+    } else {
+      ctx.save();
+    }
+
     var i;
     for (i = 0; i < this.strokes.length; i++) {
-      NS.Brushes.paint(ctx, this.strokes[i], w, h);
+      NS.Brushes.paint(clipped ? ictx : ctx, this.strokes[i], w, h);
     }
-    if (this.current) { NS.Brushes.paint(ctx, this.current, w, h); }
+    if (this.current) { NS.Brushes.paint(clipped ? ictx : ctx, this.current, w, h); }
+
+    if (clipped) {
+      // destination-in：只保留落在可涂封闭区内的笔迹像素
+      ictx.save();
+      ictx.setTransform(1, 0, 0, 1, 0, 0);
+      ictx.globalCompositeOperation = 'destination-in';
+      var mw = this.mask.width, mh = this.mask.height;
+      var scale = Math.min(this.ink.width / mw, this.ink.height / mh);
+      var dw = mw * scale, dh = mh * scale;
+      ictx.drawImage(this.mask, (this.ink.width - dw) / 2, (this.ink.height - dh) / 2, dw, dh);
+      ictx.restore();
+      ctx.save();
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.drawImage(this.ink, 0, 0);
+      ctx.restore();
+    } else {
+      ctx.restore();
+    }
   };
 
   DrawingBoard.prototype.undo = function () {

@@ -31,7 +31,7 @@
       <section class="stage">
         <div class="stage-head">
           <span class="stage-name" id="current-title">奶龙</span>
-          <span class="stage-fact" id="current-fact">奶龙是动画片里的小恐龙。</span>
+          <span class="stage-fact" id="current-fact">团团龙是一只圆滚滚的小恐龙。</span>
           <span class="work-name" id="work-name">我的画</span>
         </div>
         <div class="canvas-wrap"><canvas id="board"></canvas></div>
@@ -39,6 +39,7 @@
           <button class="act" id="btn-undo" type="button">撤销</button>
           <button class="act" id="btn-redo" type="button">重做</button>
           <button class="act" id="btn-clear" type="button">清空</button>
+          <button class="act toggle on" id="btn-constrain" type="button" aria-pressed="true">✓ 只涂图案内</button>
           <button class="act primary" id="btn-save-work" type="button">保存作品</button>
           <button class="act" id="btn-files" type="button">存到文件</button>
           <button class="act" id="btn-download" type="button">下载图片</button>
@@ -101,6 +102,7 @@
 
   <script src="./js/content/catalog.js"></script>
   <script src="./js/core/brushes.js"></script>
+  <script src="./js/core/mask.js"></script>
   <script src="./js/core/board.js"></script>
   <script src="./js/platform/storage.js"></script>
   <script src="./js/platform/exporter.js"></script>

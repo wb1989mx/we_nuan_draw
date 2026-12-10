@@ -1,3 +1,4 @@
 tools/
 *.pyc
 __pycache__/
+assets/generated/*.png
