@@ -73,15 +73,27 @@
       done: true,
       updatedAt: Date.now()
     };
+    // 先同步更新内存，保证立刻切回来时能读到刚画的笔迹
+    state.works[id] = record;
     NS.Storage.save(record).then(function () {
-      state.works[id] = record;
       refreshProgressUI();
-    }).catch(function () { /* 存储不可用时静默 */ });
+    }).catch(function () {
+      if (state.works[id] === record) { delete state.works[id]; }
+    });
   }
 
   function queueAutosave() {
     clearTimeout(state.saveTimer);
     state.saveTimer = setTimeout(saveCurrent, 500);
+  }
+
+  // 切换/离开前立刻落盘，避免待保存的笔迹被写到下一张图案上
+  function flushSave() {
+    if (state.saveTimer) {
+      clearTimeout(state.saveTimer);
+      state.saveTimer = null;
+      saveCurrent();
+    }
   }
 
   function renderedDoneCount(list) {
@@ -162,6 +174,7 @@
   }
 
   function selectMaterial(id) {
+    flushSave();
     var m = NS.Catalog.byId(id);
     if (!m) { return; }
     var rec = state.works[id];
@@ -282,6 +295,8 @@
     });
 
     setTimeout(function () { state.board.resize(); }, 120);
+    window.addEventListener('pagehide', flushSave);
+    document.addEventListener('visibilitychange', function () { if (document.hidden) { flushSave(); } });
 
     if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
       window.__DW = {
