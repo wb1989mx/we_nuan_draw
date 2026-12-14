@@ -21,6 +21,7 @@
     this.cssH = 1;
     this._raf = 0;
     this.onChange = (opts && opts.onChange) || null;
+    this.fx = NS.Effects.create(opts && opts.fx);
 
     canvas.addEventListener('pointerdown', function (e) { self._down(e); });
     canvas.addEventListener('pointermove', function (e) { self._move(e); });
@@ -49,6 +50,7 @@
     this.canvas.width = Math.round(r.width * dpr);
     this.canvas.height = Math.round(r.height * dpr);
     this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (this.fx) { this.fx.resize(r.width, r.height, dpr); }
     this.ink.width = this.canvas.width;
     this.ink.height = this.canvas.height;
     this.inkCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -101,6 +103,7 @@
       points: [this.norm(e)]
     };
     this.redoStack.length = 0;
+    if (this.fx) { this.fx.emit(this.current.points[0].x, this.current.points[0].y, this.color, this.tool); }
     this.render();
   };
 
@@ -114,6 +117,7 @@
       var last = self.current.points[self.current.points.length - 1];
       if (Math.abs(p.x - last.x) < 0.001 && Math.abs(p.y - last.y) < 0.001) { return; }
       self.current.points.push(p);
+      if (self.fx) { self.fx.emit(p.x, p.y, self.current.color, self.current.tool); }
     });
     this.schedule();
   };
@@ -198,6 +202,7 @@
   };
 
   DrawingBoard.prototype.clear = function () {
+    if (this.fx) { this.fx.clear(); }
     if (!this.strokes.length) { return false; }
     this.strokes.length = 0;
     this.redoStack.length = 0;

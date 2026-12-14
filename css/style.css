@@ -26,8 +26,8 @@ body { overflow: hidden; }
   height: 100dvh;
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding: 12px;
+  gap: 10px;
+  padding: 10px;
 }
 
 .topbar {
@@ -89,39 +89,39 @@ body { overflow: hidden; }
   flex: 1;
   min-height: 0;
   display: grid;
-  grid-template-columns: 220px minmax(0, 1fr) 200px;
-  gap: 12px;
+  grid-template-columns: 186px minmax(0, 1fr) 148px;
+  gap: 10px;
 }
 
 .panel {
   background: var(--card);
   border: 2px solid var(--line);
   border-radius: 20px;
-  padding: 16px;
+  padding: 12px;
   overflow-y: auto;
   min-height: 0;
 }
 
-.panel h2 { margin: 0 0 8px; font-size: 19px; }
-.panel h2:not(:first-child) { margin-top: 20px; }
+.panel h2 { margin: 0 0 8px; font-size: 17px; }
+.panel h2:not(:first-child) { margin-top: 14px; }
 
-.hint { color: var(--muted); font-size: 14px; line-height: 1.5; margin: 0 0 12px; }
+.hint { color: var(--muted); font-size: 13px; line-height: 1.5; margin: 0 0 10px; }
 
-.material-grid { display: grid; gap: 10px; }
+.material-grid { display: grid; gap: 8px; }
 
 .mat {
   position: relative;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   width: 100%;
   min-height: 66px;
-  padding: 6px 10px;
+  padding: 6px 8px;
   border-radius: 16px;
   border: 2px solid var(--line);
   background: #FFFDF8;
   color: var(--ink);
-  font-size: 17px;
+  font-size: 14px;
   text-align: left;
 }
 
@@ -129,7 +129,7 @@ body { overflow: hidden; }
 .mat.done { border-color: #E8B84B; background: #FFF7DC; }
 .mat.done.active { border-color: var(--accent-dark); background: #FFF0DA; }
 .mat img { width: 50px; height: 50px; flex: none; border-radius: 10px; object-fit: contain; background: #FFF; }
-.mat small { display: block; color: var(--muted); font-size: 12px; }
+.mat small { display: block; color: var(--muted); font-size: 10px; }
 .mat.done small { color: #A66B00; }
 .done-mark {
   position: absolute;
@@ -150,7 +150,7 @@ body { overflow: hidden; }
   background: var(--card);
   border: 2px solid var(--line);
   border-radius: 20px;
-  padding: 12px;
+  padding: 10px;
   display: flex;
   flex-direction: column;
   min-height: 0;
@@ -173,6 +173,7 @@ body { overflow: hidden; }
 .done-badge.on { border-color: #E8B84B; background: #FFF3D6; color: #A66B00; }
 
 .canvas-wrap {
+  position: relative;
   flex: 1;
   min-height: 0;
   border: 2px dashed var(--line);
@@ -182,18 +183,19 @@ body { overflow: hidden; }
 }
 
 #board { display: block; width: 100%; height: 100%; touch-action: none; }
+#fx-layer { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 
-.stage-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding-top: 10px; }
+.stage-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding-top: 8px; }
 
 .act {
-  min-height: 56px;
-  min-width: 76px;
-  padding: 0 14px;
+  min-height: 48px;
+  min-width: 66px;
+  padding: 0 10px;
   border-radius: 16px;
   border: 2px solid var(--line);
   background: #FFFFFF;
   color: var(--ink);
-  font-size: 17px;
+  font-size: 15px;
   font-weight: 600;
 }
 
@@ -215,26 +217,56 @@ body { overflow: hidden; }
   background: #FFFDF8;
 }
 
-.brush-list { display: grid; gap: 8px; }
+.brush-list { display: grid; gap: 6px; }
 
 .brush-btn {
-  min-height: 56px;
-  padding: 0 12px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 46px;
+  padding: 4px 6px;
   border-radius: 14px;
   border: 2px solid var(--line);
   background: #FFFDF8;
   color: var(--ink);
-  font-size: 16px;
+  font-size: 14px;
   text-align: left;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
-.brush-btn.active { border-color: var(--accent-dark); background: #FFF0DA; }
-.brush-btn small { display: block; color: var(--muted); font-size: 12px; }
+.brush-icon { flex: none; width: 30px; height: 30px; display: block; }
+.brush-icon svg { width: 100%; height: 100%; display: block; }
+.brush-label { min-width: 0; line-height: 1.25; }
+.brush-btn small { display: block; color: var(--muted); font-size: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-.palette { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.brush-btn.active {
+  border-color: var(--accent-dark);
+  background: #FFF0DA;
+  box-shadow: 0 0 0 3px rgba(255, 176, 103, 0.28);
+  animation: brushPop 0.34s ease-out;
+}
+.brush-btn.active .brush-icon { animation: brushWiggle 0.5s ease-out; }
+.brush-btn.active::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(105deg, transparent 25%, rgba(255, 255, 255, 0.85) 48%, transparent 72%);
+  transform: translateX(-120%);
+  animation: brushSweep 0.5s ease-out;
+  pointer-events: none;
+}
+@keyframes brushPop { 0% { transform: scale(1); } 45% { transform: scale(1.05); } 100% { transform: scale(1); } }
+@keyframes brushWiggle { 0% { transform: rotate(-14deg) scale(0.9); } 55% { transform: rotate(8deg) scale(1.12); } 100% { transform: rotate(0) scale(1); } }
+@keyframes brushSweep { to { transform: translateX(120%); } }
+
+.palette { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
 
 .swatch {
-  height: 56px;
+  height: 46px;
   border-radius: 16px;
   border: 3px solid #FFFFFF;
   box-shadow: 0 0 0 2px var(--line);

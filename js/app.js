@@ -14,6 +14,14 @@
     works: {}
   };
 
+  // 画笔按钮直接画成笔的形状，孩子不用读字也能认出来
+  var BRUSH_ICONS = {
+    crayon: '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 27 L11 19 L22 8 L26 12 L15 23 Z" fill="#E8914A" stroke="#B85C1E" stroke-width="1.4" stroke-linejoin="round"/><path d="M8 27 L11 19 L15 23 Z" fill="#B85C1E"/><path d="M15 17 L21 11" stroke="#FFF3D6" stroke-width="3"/></svg>',
+    marker: '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 5 Q12 3 14 5 L23 14 Q25 16 23 18 L15 26 Q13 28 11 26 L6 21 Q4 19 6 17 Z" fill="#85B7EB" stroke="#4A7FB5" stroke-width="1.4" stroke-linejoin="round"/><path d="M6 21 L11 26 L15 26 L11 19 Z" fill="#4A7FB5"/><path d="M14 10 L20 16" stroke="#EAF3FF" stroke-width="3"/></svg>',
+    watercolor: '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M19 4 L28 13 L15 26 L6 17 Z" fill="#5FB8B0" stroke="#3F8A85" stroke-width="1.4" stroke-linejoin="round"/><path d="M6 17 Q3 25 11 29 Q9 22 6 17 Z" fill="#3F8A85"/><path d="M27 20 a4 4 0 0 1 4 4 q0 3 -4 5 q-4 -2 -4 -5 a4 4 0 0 1 4 -4" fill="#5FB8B0"/></svg>',
+    glitter: '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M18 4 L28 14 L14 28 L4 18 Z" fill="#F5B921" stroke="#C88B00" stroke-width="1.4" stroke-linejoin="round"/><path d="M4 18 L14 28 L14 22 Z" fill="#C88B00"/><path d="M25 3 l1.3 3.7 3.7 1.3 -3.7 1.3 -1.3 3.7 -1.3 -3.7 -3.7 -1.3 3.7 -1.3 z" fill="#FAC775"/></svg>'
+  };
+
   function $(id) { return document.getElementById(id); }
 
   function toast(msg) {
@@ -228,10 +236,17 @@
       var el = document.createElement('button');
       el.type = 'button';
       el.className = 'brush-btn' + (b.id === state.brush ? ' active' : '');
-      el.textContent = b.title;
+      var icon = document.createElement('span');
+      icon.className = 'brush-icon';
+      icon.innerHTML = BRUSH_ICONS[b.id] || '';
+      var label = document.createElement('span');
+      label.className = 'brush-label';
+      label.textContent = b.title;
       var small = document.createElement('small');
       small.textContent = b.hint;
-      el.appendChild(small);
+      label.appendChild(small);
+      el.appendChild(icon);
+      el.appendChild(label);
       el.onclick = function () {
         state.brush = b.id;
         state.board.setTool(state.brush, state.color, state.size);
@@ -261,7 +276,7 @@
   }
 
   function init() {
-    state.board = new NS.DrawingBoard($('board'), { onChange: queueAutosave });
+    state.board = new NS.DrawingBoard($('board'), { onChange: queueAutosave, fx: $('fx-layer') });
     renderConstrain();
 
     loadWorks().then(function () {
@@ -305,6 +320,7 @@
         isDone: isDone,
         works: function () { return state.works; },
         clearBoard: clearBoard,
+        fxCount: function () { return state.board.fx ? state.board.fx.items.length : 0; },
         saveNow: saveCurrent,
         setConstrain: function (v) { state.constrain = !!v; state.board.setConstrain(state.constrain); renderConstrain(); }
       };

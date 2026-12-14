@@ -1,4 +1,4 @@
-var CACHE = 'nuannuan-draw-v5';
+var CACHE = 'nuannuan-draw-v6';
 
 var ASSETS = [
   './',
@@ -9,6 +9,7 @@ var ASSETS = [
   './js/core/brushes.js',
   './js/core/board.js',
   './js/core/mask.js',
+  './js/core/effects.js',
   './js/platform/storage.js',
   './js/platform/exporter.js',
   './js/platform/install.js',
