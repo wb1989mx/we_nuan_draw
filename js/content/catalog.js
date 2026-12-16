@@ -130,6 +130,174 @@
       brushes: ['glitter', 'crayon'],
       fact: '星星自己是会发光的大火球。', difficulty: 1
     },
+    {
+      id: 'icequeen', theme: 'fantasy', title: '冰雪女王',
+      outline: './assets/generated/icequeen.webp',
+      palette: ['#85B7EB', '#FFFFFF', '#B79ACF', '#FBE7A1'],
+      brushes: ['glitter', 'watercolor', 'crayon'],
+      fact: '冰是水在很冷的时候结成的，会滑滑的。', difficulty: 2
+    },
+    {
+      id: 'wishprincess', theme: 'fantasy', title: '星愿公主',
+      outline: './assets/generated/wishprincess.webp',
+      palette: ['#F4C0D1', '#FBE7A1', '#B79ACF', '#85B7EB'],
+      brushes: ['glitter', 'crayon'],
+      fact: '许愿星是故事里闪闪发亮的小星星。', difficulty: 1
+    },
+    {
+      id: 'roseprincess', theme: 'fantasy', title: '玫瑰公主',
+      outline: './assets/generated/roseprincess.webp',
+      palette: ['#E24B4A', '#D4537E', '#F4C0D1', '#639922'],
+      brushes: ['crayon', 'watercolor'],
+      fact: '玫瑰的花瓣一层包着一层。', difficulty: 2
+    },
+    {
+      id: 'moonfairy', theme: 'fantasy', title: '月光仙子',
+      outline: './assets/generated/moonfairy.webp',
+      palette: ['#B79ACF', '#FBE7A1', '#85B7EB', '#FFFFFF'],
+      brushes: ['glitter', 'watercolor'],
+      fact: '月亮自己不发光，是反射太阳的光。', difficulty: 2
+    },
+    {
+      id: 'pearlprincess', theme: 'fantasy', title: '珍珠海公主',
+      outline: './assets/generated/pearlprincess.webp',
+      palette: ['#85B7EB', '#A8D8C8', '#F4C0D1', '#FFFFFF'],
+      brushes: ['watercolor', 'glitter'],
+      fact: '珍珠长在贝壳里，圆圆的会反光。', difficulty: 2
+    },
+    {
+      id: 'littleangel', theme: 'fantasy', title: '云端小天使',
+      outline: './assets/generated/littleangel.webp',
+      palette: ['#FFFFFF', '#FBE7A1', '#85B7EB', '#F4C0D1'],
+      brushes: ['watercolor', 'glitter'],
+      fact: '天使是故事里带翅膀的善良角色。', difficulty: 1
+    },
+    {
+      id: 'flowerfairy', theme: 'fantasy', title: '花仙子',
+      outline: './assets/generated/flowerfairy.webp',
+      palette: ['#F4C0D1', '#D4537E', '#639922', '#FBE7A1'],
+      brushes: ['watercolor', 'crayon'],
+      fact: '花朵的颜色来自花瓣里的小色素。', difficulty: 2
+    },
+    {
+      id: 'candywitch', theme: 'fantasy', title: '糖果女巫',
+      outline: './assets/generated/candywitch.webp',
+      palette: ['#D4537E', '#F4C0D1', '#FBE7A1', '#B79ACF'],
+      brushes: ['marker', 'glitter'],
+      fact: '女巫是童话里会魔法的人。', difficulty: 2
+    },
+    {
+      id: 'sparkbeast', theme: 'fantasy', title: '电光小兽',
+      outline: './assets/generated/sparkbeast.webp',
+      palette: ['#FBE7A1', '#EF9F27', '#2C2C2A', '#F4C0D1'],
+      brushes: ['crayon', 'glitter'],
+      fact: '闪电是天空里一下一下的放电。', difficulty: 1
+    },
+    {
+      id: 'pocketcat', theme: 'fantasy', title: '口袋机器猫',
+      outline: './assets/generated/pocketcat.webp',
+      palette: ['#85B7EB', '#FFFFFF', '#E24B4A', '#FBE7A1'],
+      brushes: ['marker', 'crayon'],
+      fact: '铃铛一摇就会叮当响。', difficulty: 1
+    },
+    {
+      id: 'redhero', theme: 'fantasy', title: '红披风小英雄',
+      outline: './assets/generated/redhero.webp',
+      palette: ['#E24B4A', '#FBE7A1', '#85B7EB', '#2C2C2A'],
+      brushes: ['marker', 'crayon'],
+      fact: '披风是英雄故事里常见的装扮。', difficulty: 2
+    },
+    {
+      id: 'webhero', theme: 'fantasy', title: '蛛网小英雄',
+      outline: './assets/generated/webhero.webp',
+      palette: ['#2C2C2A', '#E24B4A', '#85B7EB', '#FBE7A1'],
+      brushes: ['crayon', 'marker'],
+      fact: '蜘蛛丝很细，却很结实。', difficulty: 2
+    },
+    {
+      id: 'starninja', theme: 'fantasy', title: '星星小忍者',
+      outline: './assets/generated/starninja.webp',
+      palette: ['#2C2C2A', '#B79ACF', '#E24B4A', '#FBE7A1'],
+      brushes: ['marker', 'crayon'],
+      fact: '忍者是日本故事里的武士角色。', difficulty: 2
+    },
+    {
+      id: 'magicschoolgirl', theme: 'fantasy', title: '双马尾魔法少女',
+      outline: './assets/generated/magicschoolgirl.webp',
+      palette: ['#F4C0D1', '#D4537E', '#FBE7A1', '#B79ACF'],
+      brushes: ['glitter', 'crayon'],
+      fact: '双马尾就是把头发扎成两边两束。', difficulty: 1
+    },
+    {
+      id: 'cowboydoll', theme: 'fantasy', title: '牛仔小娃娃',
+      outline: './assets/generated/cowboydoll.webp',
+      palette: ['#EF9F27', '#F4C0D1', '#639922', '#85B7EB'],
+      brushes: ['crayon', 'marker'],
+      fact: '牛仔帽宽宽的边可以挡太阳。', difficulty: 2
+    },
+    {
+      id: 'spacekid', theme: 'fantasy', title: '太空小宇航',
+      outline: './assets/generated/spacekid.webp',
+      palette: ['#FFFFFF', '#85B7EB', '#2C2C2A', '#FBE7A1'],
+      brushes: ['marker', 'glitter'],
+      fact: '宇航员在太空要穿厚厚的宇航服。', difficulty: 2
+    },
+    {
+      id: 'rainbowpony', theme: 'fantasy', title: '彩虹小马',
+      outline: './assets/generated/rainbowpony.webp',
+      palette: ['#F4C0D1', '#EF9F27', '#FBE7A1', '#85B7EB'],
+      brushes: ['glitter', 'watercolor'],
+      fact: '彩虹有好几种颜色，排成一条弧。', difficulty: 1
+    },
+    {
+      id: 'puddingcat', theme: 'fantasy', title: '布丁小猫',
+      outline: './assets/generated/puddingcat.webp',
+      palette: ['#FBE7A1', '#EF9F27', '#F4C0D1', '#FFFFFF'],
+      brushes: ['watercolor', 'crayon'],
+      fact: '布丁软软的，是用牛奶和鸡蛋做的。', difficulty: 1
+    },
+    {
+      id: 'donutpup', theme: 'fantasy', title: '甜圈小狗',
+      outline: './assets/generated/donutpup.webp',
+      palette: ['#F4C0D1', '#FBE7A1', '#B79ACF', '#FFFFFF'],
+      brushes: ['crayon', 'marker'],
+      fact: '甜甜圈中间有一个圆圆的洞。', difficulty: 1
+    },
+    {
+      id: 'cottonlamb', theme: 'fantasy', title: '棉花小羊',
+      outline: './assets/generated/cottonlamb.webp',
+      palette: ['#FFFFFF', '#F4C0D1', '#639922', '#FBE7A1'],
+      brushes: ['watercolor', 'crayon'],
+      fact: '羊毛剪下来可以织成暖暖的毛衣。', difficulty: 1
+    },
+    {
+      id: 'mushroomsprite', theme: 'fantasy', title: '蘑菇小精灵',
+      outline: './assets/generated/mushroomsprite.webp',
+      palette: ['#E24B4A', '#FFFFFF', '#639922', '#FBE7A1'],
+      brushes: ['crayon', 'watercolor'],
+      fact: '蘑菇伞盖下面有细细的褶。', difficulty: 1
+    },
+    {
+      id: 'cherrydoll', theme: 'fantasy', title: '樱桃小娃娃',
+      outline: './assets/generated/cherrydoll.webp',
+      palette: ['#E24B4A', '#639922', '#F4C0D1', '#FBE7A1'],
+      brushes: ['crayon', 'glitter'],
+      fact: '樱桃小小的、红红的，吃起来甜甜的。', difficulty: 1
+    },
+    {
+      id: 'gemrobot', theme: 'fantasy', title: '宝石小机器人',
+      outline: './assets/generated/gemrobot.webp',
+      palette: ['#85B7EB', '#B79ACF', '#FBE7A1', '#A8D8C8'],
+      brushes: ['marker', 'glitter'],
+      fact: '宝石有很多切面，会闪闪发光。', difficulty: 2
+    },
+    {
+      id: 'cloudbear', theme: 'fantasy', title: '云朵小熊',
+      outline: './assets/generated/cloudbear.webp',
+      palette: ['#F4C0D1', '#85B7EB', '#FBE7A1', '#FFFFFF'],
+      brushes: ['crayon', 'watercolor'],
+      fact: '云是很多小水滴聚在一起变成的。', difficulty: 1
+    },
 
     {
       id: 'cat', theme: 'animal', title: '小花猫',

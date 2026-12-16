@@ -1,4 +1,4 @@
-var CACHE = 'nuannuan-draw-v6';
+var CACHE = 'nuannuan-draw-v7';
 
 var ASSETS = [
   './',
@@ -64,7 +64,31 @@ var ASSETS = [
   './assets/generated/sakura.webp',
   './assets/generated/tulip.webp',
   './assets/generated/lavender.webp',
-  './assets/generated/clover.webp'
+  './assets/generated/clover.webp',
+  './assets/generated/icequeen.webp',
+  './assets/generated/wishprincess.webp',
+  './assets/generated/roseprincess.webp',
+  './assets/generated/moonfairy.webp',
+  './assets/generated/pearlprincess.webp',
+  './assets/generated/littleangel.webp',
+  './assets/generated/flowerfairy.webp',
+  './assets/generated/candywitch.webp',
+  './assets/generated/sparkbeast.webp',
+  './assets/generated/pocketcat.webp',
+  './assets/generated/redhero.webp',
+  './assets/generated/webhero.webp',
+  './assets/generated/starninja.webp',
+  './assets/generated/magicschoolgirl.webp',
+  './assets/generated/cowboydoll.webp',
+  './assets/generated/spacekid.webp',
+  './assets/generated/rainbowpony.webp',
+  './assets/generated/puddingcat.webp',
+  './assets/generated/donutpup.webp',
+  './assets/generated/cottonlamb.webp',
+  './assets/generated/mushroomsprite.webp',
+  './assets/generated/cherrydoll.webp',
+  './assets/generated/gemrobot.webp',
+  './assets/generated/cloudbear.webp'
 ];
 
 self.addEventListener('install', function (e) {
