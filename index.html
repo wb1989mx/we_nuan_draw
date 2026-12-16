@@ -34,7 +34,10 @@
           <span class="stage-fact" id="current-fact">团团龙是一只圆滚滚的小恐龙。</span>
           <span class="done-badge" id="done-badge">还没画</span>
         </div>
-        <div class="canvas-wrap"><canvas id="board"></canvas></div>
+        <div class="canvas-wrap">
+          <canvas id="board"></canvas>
+          <canvas id="fx-layer" aria-hidden="true"></canvas>
+        </div>
         <div class="stage-actions">
           <button class="act" id="btn-undo" type="button">撤销</button>
           <button class="act" id="btn-redo" type="button">重做</button>
@@ -84,6 +87,7 @@
   <script src="./js/content/catalog.js"></script>
   <script src="./js/core/brushes.js"></script>
   <script src="./js/core/mask.js"></script>
+  <script src="./js/core/effects.js"></script>
   <script src="./js/core/board.js"></script>
   <script src="./js/platform/storage.js"></script>
   <script src="./js/platform/exporter.js"></script>
